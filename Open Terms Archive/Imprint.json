@@ -1,0 +1,16 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-07T22:31:05.769Z",
+    "serviceName": "Open Terms Archive",
+    "sourceDocuments": [
+      {
+        "id": "en-legal-notice",
+        "fetch": "https://opentermsarchive.org/en/legal-notice",
+        "select": ".textcontent",
+        "mimeType": "text/html",
+        "snapshotId": "697d397ce2cfb296674eb0d0bbe25b75c4902d87"
+      }
+    ]
+  }
+}
