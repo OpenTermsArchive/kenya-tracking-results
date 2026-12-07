@@ -1,0 +1,22 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-07T22:31:02.977Z",
+    "serviceName": "M-PESA",
+    "sourceDocuments": [
+      {
+        "id": "media-center-landing-terms-and-conditions-m-pesa-customer-terms-conditions",
+        "fetch": "https://www.safaricom.co.ke/media-center-landing/terms-and-conditions/m-pesa-customer-terms-conditions",
+        "select": [
+          ".content-section"
+        ],
+        "remove": [
+          ".card-body"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "63542ff3dd7ed3c579ee475b5c8ea2f0af032012"
+      }
+    ]
+  }
+}
