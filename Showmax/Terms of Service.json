@@ -1,0 +1,22 @@
+{
+  "status": "failed",
+  "event": {
+    "date": "2026-12-07T22:32:01.099Z",
+    "serviceName": "Showmax",
+    "sourceDocuments": [
+      {
+        "id": "ke-terms-of-use",
+        "fetch": "https://stories.showmax.com/ke/terms-of-use",
+        "select": [
+          ".py-12"
+        ],
+        "executeClientScripts": true,
+        "mimeType": null,
+        "snapshotId": null
+      }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: net::ERR_NAME_NOT_RESOLVED at https://stories.showmax.com/ke/terms-of-use"
+    ]
+  }
+}
