@@ -1,0 +1,15 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-07T22:30:34.282Z",
+    "serviceName": "FXPesa",
+    "sourceDocuments": [
+      {
+        "id": "website-documents-FXPesa_powered_by_Equiti-_Terms_and_Conditions_EN_19_Aug",
+        "fetch": "https://eq-cdn.equiti-me.com/website/documents/FXPesa_powered_by_Equiti-_Terms_and_Conditions_EN_19_Aug.pdf",
+        "mimeType": "application/pdf",
+        "snapshotId": "c81093f40c58944e4998b8e56c6ce8a15b94cab0"
+      }
+    ]
+  }
+}
