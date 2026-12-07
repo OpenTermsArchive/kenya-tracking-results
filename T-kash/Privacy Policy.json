@@ -1,0 +1,19 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-07T22:31:22.305Z",
+    "serviceName": "T-kash",
+    "sourceDocuments": [
+      {
+        "id": "t-kash-terms-and-conditions",
+        "fetch": "https://telkom.co.ke/t-kash-terms-and-conditions/",
+        "select": [
+          ".elementor-element-e0b546e .elementor-heading-title",
+          ".elementor-element-8e2f0a3 > .elementor-widget-container"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "738caa1050e5ad38a332306411a33983f2c36498"
+      }
+    ]
+  }
+}
