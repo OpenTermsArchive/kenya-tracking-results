@@ -1,0 +1,21 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-07T22:30:08.560Z",
+    "serviceName": "#Payless",
+    "sourceDocuments": [
+      {
+        "id": "terms-and-conditions",
+        "fetch": "https://payless.africa/terms-and-conditions",
+        "select": [
+          ".framer-188luzq"
+        ],
+        "remove": [
+          ".framer-styles-preset-ggxnek"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "cf853002a407cfabac5d4c1b19336ae1f9b276f6"
+      }
+    ]
+  }
+}
