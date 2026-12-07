@@ -1,0 +1,18 @@
+{
+  "status": "failed",
+  "event": {
+    "date": "2026-12-07T22:30:42.725Z",
+    "serviceName": "Kenya Revenue Authority",
+    "sourceDocuments": [
+      {
+        "id": "images-Corporate_Website_Terms_Conditions",
+        "fetch": "https://www.kra.go.ke/images/Corporate_Website_Terms_Conditions.pdf",
+        "mimeType": "text/html",
+        "snapshotId": "a2a6ceba8b5e038200bbc68e6c39a1973753b5fa"
+      }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"undefined\" has no match in the web page at 'https://www.kra.go.ke/images/Corporate_Website_Terms_Conditions.pdf'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
+    ]
+  }
+}
