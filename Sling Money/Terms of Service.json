@@ -1,0 +1,21 @@
+{
+  "status": "failed",
+  "event": {
+    "date": "2026-12-07T22:31:09.498Z",
+    "serviceName": "Sling Money",
+    "sourceDocuments": [
+      {
+        "id": "legal-terms-of-service",
+        "fetch": "https://sling.money/legal/terms-of-service",
+        "select": [
+          ".framer-1s6u3nd"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "26059cbe0b9cb2e7bcd2fb6a3a713ac1b1d556ac"
+      }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"[\".framer-1s6u3nd\"]\" has no match in the web page at 'https://sling.money/legal/terms-of-service'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
+    ]
+  }
+}
