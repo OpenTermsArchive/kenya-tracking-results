@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-07T22:31:39.057Z",
+    "serviceName": "Wasili Kenya Safaris",
+    "sourceDocuments": [
+      {
+        "id": "index.php-gallery-2-general-information-terms-conditions",
+        "fetch": "https://www.wasilikenyasafaris.com/index.php/gallery-2/general-information/terms-conditions#:~:text=Booking%20%26%20Payment%20Terms,days%20prior%20to%20safari%20commencement.",
+        "select": [
+          "#sp-main-body"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "53b3ea0b5fd28f430c45deda0fa6d6086eb662ca"
+      }
+    ]
+  }
+}
