@@ -1,0 +1,16 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-07T22:31:04.723Z",
+    "serviceName": "Open Terms Archive",
+    "sourceDocuments": [
+      {
+        "id": "en-privacy-policy",
+        "fetch": "https://opentermsarchive.org/en/privacy-policy",
+        "select": ".textcontent",
+        "mimeType": "text/html",
+        "snapshotId": "03e187d037d1b3639d40c27d597ef51dbb9bfabb"
+      }
+    ]
+  }
+}
