@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-07T22:30:27.829Z",
+    "serviceName": "Betika",
+    "sourceDocuments": [
+      {
+        "id": "terms_and_conditions",
+        "fetch": "https://www.ke.sportpesa.com/terms_and_conditions",
+        "select": [
+          ".text-content"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "17c270c06885ff2a6f44aba3c3398d57c4f61b58"
+      }
+    ]
+  }
+}
