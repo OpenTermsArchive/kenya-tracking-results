@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-07T22:30:29.586Z",
+    "serviceName": "Bima Rahisi",
+    "sourceDocuments": [
+      {
+        "id": "terms-conditions",
+        "fetch": "https://www.bimarahisi.com/terms-conditions",
+        "select": [
+          ".blog-page"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "38ea3e7509f0d9fd999c14826460065e61265256"
+      }
+    ]
+  }
+}
