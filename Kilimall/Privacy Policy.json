@@ -1,0 +1,21 @@
+{
+  "status": "failed",
+  "event": {
+    "date": "2026-12-07T22:30:48.393Z",
+    "serviceName": "Kilimall",
+    "sourceDocuments": [
+      {
+        "id": "help-center-detail-2467",
+        "fetch": "https://helpcenter.kilimall.com/help-center/detail/2467?cid=4&aid=96",
+        "select": [
+          ".help-detail-page"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "1375fd6d474675cff355d5f0d6486695641153a2"
+      }
+    ],
+    "reasons": [
+      "[extraction] Extract failed: The provided selector \"[\".help-detail-page\"]\" has no match in the web page at 'https://helpcenter.kilimall.com/help-center/detail/2467?cid=4&aid=96'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
+    ]
+  }
+}
