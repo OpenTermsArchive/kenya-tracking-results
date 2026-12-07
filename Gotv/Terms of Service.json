@@ -1,0 +1,15 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-07T22:30:41.911Z",
+    "serviceName": "Gotv",
+    "sourceDocuments": [
+      {
+        "id": "media-2140-gotv-subscriber-terms-and-conditions-kenya",
+        "fetch": "https://www.multichoice.com/media/2140/gotv-subscriber-terms-and-conditions-kenya.pdf",
+        "mimeType": "application/pdf",
+        "snapshotId": "3720bb461b3d4d3042a4e61248fcbc46b6988063"
+      }
+    ]
+  }
+}
