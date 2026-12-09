@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-56346aa3-b62c-413f-b813-3ddf90910878",
+  "runId": "ota-run-5669fb79-b736-43be-a0b8-85c77be1e46e",
   "collectionId": "kenya",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-09T10:30:03.736Z",
-    "endDate": "2026-12-09T10:31:44.542Z",
+    "startDate": "2026-12-09T22:30:03.040Z",
+    "endDate": null,
     "engineVersion": "17.0.2",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "2063ec8d9519254f140cb425ac9a2d6e61c55b6e",
@@ -14,26 +14,17 @@
     "terms": 18
   },
   "tracked": {
-    "ok": 12,
-    "failed": 6
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 18,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
     "newFailures": [],
     "recoveries": [],
-    "reasonChanges": [
-      {
-        "serviceId": "GlovoApp Kenya",
-        "termsType": "Terms of Service"
-      },
-      {
-        "serviceId": "Kilimall",
-        "termsType": "Privacy Policy"
-      }
-    ]
+    "reasonChanges": []
   },
   "transientErrors": 0
 }
