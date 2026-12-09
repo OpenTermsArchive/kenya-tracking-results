@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-08T22:30:41.938Z",
+    "date": "2026-12-09T10:31:01.386Z",
     "serviceName": "Kilimall",
     "sourceDocuments": [
       {
@@ -10,12 +10,12 @@
         "select": [
           ".help-detail-page"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "46d8968c290f28ef40b32c7ed46208c182277c7e"
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 404 when trying to fetch 'https://helpcenter.kilimall.com/help-center/detail/2467?cid=4&aid=96'"
+      "[extraction] Extract failed: The provided selector \"[\".help-detail-page\"]\" has no match in the web page at 'https://helpcenter.kilimall.com/help-center/detail/2467?cid=4&aid=96'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
