@@ -4,9 +4,9 @@
   "schedule": "30 */12 * * *",
   "lastRun": {
     "startDate": "2026-12-10T22:30:03.198Z",
-    "endDate": null,
+    "endDate": "2026-12-10T22:31:30.533Z",
     "engineVersion": "17.0.2",
-    "status": "in_progress"
+    "status": "completed"
   },
   "declarations": {
     "commit": "2063ec8d9519254f140cb425ac9a2d6e61c55b6e",
@@ -14,11 +14,11 @@
     "terms": 18
   },
   "tracked": {
-    "ok": 0,
-    "failed": 0
+    "ok": 12,
+    "failed": 6
   },
   "coverage": {
-    "processed": 0,
+    "processed": 18,
     "skipped": []
   },
   "transitions": {
