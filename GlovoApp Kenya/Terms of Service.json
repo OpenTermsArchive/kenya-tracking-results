@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-09T22:31:23.991Z",
+    "date": "2026-12-14T22:30:51.391Z",
     "serviceName": "GlovoApp Kenya",
     "sourceDocuments": [
       {
@@ -13,12 +13,12 @@
         "remove": [
           "#country-selector"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "34305327660edd1e6d1a007a949eb35800f2ea1e"
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://glovoapp.com/docs/en/legal/terms/?country=ke'"
+      "[extraction] Extract failed: The provided selector \"[\"#legal_content_1\"]\" has no match in the web page at 'https://glovoapp.com/docs/en/legal/terms/?country=ke'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
