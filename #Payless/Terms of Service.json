@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-07T22:30:08.560Z",
+    "date": "2026-12-15T22:30:04.074Z",
     "serviceName": "#Payless",
     "sourceDocuments": [
       {
@@ -13,9 +13,12 @@
         "remove": [
           ".framer-styles-preset-ggxnek"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "cf853002a407cfabac5d4c1b19336ae1f9b276f6"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 404 when trying to fetch 'https://payless.africa/terms-and-conditions'"
     ]
   }
 }
