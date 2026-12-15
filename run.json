@@ -4,9 +4,9 @@
   "schedule": "30 */12 * * *",
   "lastRun": {
     "startDate": "2026-12-15T22:30:02.659Z",
-    "endDate": null,
+    "endDate": "2026-12-15T22:32:30.866Z",
     "engineVersion": "17.0.2",
-    "status": "in_progress"
+    "status": "completed"
   },
   "declarations": {
     "commit": "2063ec8d9519254f140cb425ac9a2d6e61c55b6e",
@@ -14,17 +14,22 @@
     "terms": 18
   },
   "tracked": {
-    "ok": 0,
-    "failed": 0
+    "ok": 11,
+    "failed": 7
   },
   "coverage": {
-    "processed": 0,
+    "processed": 18,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [],
+    "newFailures": [
+      {
+        "serviceId": "#Payless",
+        "termsType": "Terms of Service"
+      }
+    ],
     "recoveries": [],
     "reasonChanges": []
   },
-  "transientErrors": 0
+  "transientErrors": 1
 }
