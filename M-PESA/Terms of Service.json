@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-07T22:31:02.977Z",
+    "date": "2026-12-15T22:32:29.956Z",
     "serviceName": "M-PESA",
     "sourceDocuments": [
       {
@@ -15,8 +15,13 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "63542ff3dd7ed3c579ee475b5c8ea2f0af032012"
+        "snapshotId": "f07cb3375677fc24d4f8a31867c7d0cc7ee332aa"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://www.safaricom.co.ke/media-center-landing/terms-and-conditions/m-pesa-customer-terms-conditions'"
+      ]
+    }
   }
 }
