@@ -1,0 +1,29 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T22:33:54.332Z",
+    "serviceName": "Discord",
+    "sourceDocuments": [
+      {
+        "id": "hc-en-us-articles-37891902561687-Data-Processing-Agreement-Discord-as-a-Processor",
+        "fetch": "https://support.discord.com/hc/en-us/articles/37891902561687-Data-Processing-Agreement-Discord-as-a-Processor",
+        "select": [
+          ".article-body"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "194c269c8c3dd16fa338fce7b785dde1115a0cab"
+      },
+      {
+        "id": "hc-en-us-articles-37894290456087-Data-Security-Terms",
+        "fetch": "https://support.discord.com/hc/en-us/articles/37894290456087-Data-Security-Terms",
+        "select": [
+          ".article-body"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "1ce5860e6a2efe81127689675dd052c56a194d4a"
+      }
+    ]
+  }
+}
