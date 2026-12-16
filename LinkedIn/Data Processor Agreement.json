@@ -1,0 +1,31 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:26:09.252Z",
+    "serviceName": "LinkedIn",
+    "sourceDocuments": [
+      {
+        "id": "legal-l-dpa",
+        "fetch": "https://www.linkedin.com/legal/l/dpa",
+        "select": "main",
+        "remove": ".banner__image-container",
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "4f46fed216150c5be842d5c7555ff99dd8570ce8"
+      },
+      {
+        "id": "legal-l-bd-dpa",
+        "fetch": "https://www.linkedin.com/legal/l/bd-dpa",
+        "select": "main",
+        "remove": ".banner__image-container",
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "a719dfe7b9272490f2bf5988e1248d778e809938"
+      }
+    ]
+  }
+}
