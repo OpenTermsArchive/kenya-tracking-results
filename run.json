@@ -4,9 +4,9 @@
   "schedule": "30 */12 * * *",
   "lastRun": {
     "startDate": "2026-12-16T10:30:03.624Z",
-    "endDate": null,
+    "endDate": "2026-12-16T10:50:57.720Z",
     "engineVersion": "17.0.2",
-    "status": "in_progress"
+    "status": "crashed"
   },
   "declarations": {
     "commit": "aef0e543e4199576c104394ec7e580fd07d66453",
@@ -14,12 +14,138 @@
     "terms": 30
   },
   "tracked": {
-    "ok": 0,
+    "ok": 5,
     "failed": 0
   },
   "coverage": {
-    "processed": 0,
-    "skipped": []
+    "processed": 5,
+    "skipped": [
+      {
+        "serviceId": "#Payless",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Betika",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Bima Rahisi",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "FXPesa",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Facebook",
+        "termsType": "Advertising Content Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Facebook",
+        "termsType": "Trackers Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Facebook",
+        "termsType": "Law Enforcement Guidelines",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Facebook",
+        "termsType": "Content Monetisation Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Facebook",
+        "termsType": "Commercial Terms",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Facebook",
+        "termsType": "Developer Terms",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Facebook",
+        "termsType": "Deceased Users",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Faiba Mobile",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "GlovoApp Kenya",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Gotv",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Kenya Revenue Authority",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Kilimall",
+        "termsType": "Privacy Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "M-PESA",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Open Terms Archive",
+        "termsType": "Privacy Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Open Terms Archive",
+        "termsType": "Imprint",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Showmax",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Sling Money",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "T-kash",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "T-kash",
+        "termsType": "Privacy Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Tuko News",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Wasili Kenya Safaris",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      }
+    ]
   },
   "transitions": {
     "newFailures": [],
