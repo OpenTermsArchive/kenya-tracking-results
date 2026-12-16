@@ -1,0 +1,20 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:30:46.437Z",
+    "serviceName": "X",
+    "sourceDocuments": [
+      {
+        "id": "en-rules-and-policies-x-law-enforcement-support",
+        "fetch": "https://help.x.com/en/rules-and-policies/x-law-enforcement-support",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "mimeType": "text/html",
+        "snapshotId": "3b0312742e30e17261b824435f7f851039da461e"
+      }
+    ]
+  }
+}
