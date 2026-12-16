@@ -1,0 +1,22 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:30:52.049Z",
+    "serviceName": "X",
+    "sourceDocuments": [
+      {
+        "id": "en-purchaser-terms",
+        "fetch": "https://legal.x.com/en/purchaser-terms.html",
+        "select": "main",
+        "remove": [
+          ".p01-single-page-site-header",
+          ".p02-statement-masthead",
+          ".p05-chapter-navigation",
+          ".p05__wrapper-mobile"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "417119d15d4a7507b38d0776905b4a18de0cabde"
+      }
+    ]
+  }
+}
