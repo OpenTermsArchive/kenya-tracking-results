@@ -1,0 +1,32 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T22:33:04.849Z",
+    "serviceName": "Discord",
+    "sourceDocuments": [
+      {
+        "id": "terms-cookie-policy",
+        "fetch": "https://discord.com/terms/cookie-policy",
+        "select": [
+          ".section-rich"
+        ],
+        "remove": [
+          ".archived-link",
+          ".link-terms"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "c728f56d107d94009d8302736ac1873686bee954"
+      },
+      {
+        "id": "hc-en-us-articles-32692261672471-App-Tracking-Transparency-for-iOS",
+        "fetch": "https://support.discord.com/hc/en-us/articles/32692261672471-App-Tracking-Transparency-for-iOS",
+        "select": [
+          ".article-body"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "66765f7baa603995acf319f3b16577a9d0512c74"
+      }
+    ]
+  }
+}
