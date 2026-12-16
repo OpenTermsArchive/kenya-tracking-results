@@ -1,0 +1,30 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T22:58:13.067Z",
+    "serviceName": "Facebook",
+    "sourceDocuments": [
+      {
+        "id": "privacy-policies-cookies-printable",
+        "fetch": "https://mbasic.facebook.com/privacy/policies/cookies/printable/?locale=en_GB",
+        "select": [
+          "#root"
+        ],
+        "remove": [
+          "img",
+          "[href=\"#\"]"
+        ],
+        "filter": [
+          {
+            "removeQueryParams": [
+              "h",
+              "locale2"
+            ]
+          }
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "63f8b7c03f274f730aa1bd495ed5986ea0bc540a"
+      }
+    ]
+  }
+}
