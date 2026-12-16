@@ -1,0 +1,31 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:26:06.762Z",
+    "serviceName": "LinkedIn",
+    "sourceDocuments": [
+      {
+        "id": "legal-l-page-joint-controller-addendum",
+        "fetch": "https://www.linkedin.com/legal/l/page-joint-controller-addendum",
+        "select": "main",
+        "remove": ".social-share",
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "98a4421be1d88b7c5bf4b5f52724fb037524660b"
+      },
+      {
+        "id": "legal-l-linkedin-independent-controller-addendum",
+        "fetch": "https://www.linkedin.com/legal/l/linkedin-independent-controller-addendum",
+        "select": "main",
+        "remove": ".social-share",
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "e799246a43e310ee0a48b96fca2d9781ef40b434"
+      }
+    ]
+  }
+}
