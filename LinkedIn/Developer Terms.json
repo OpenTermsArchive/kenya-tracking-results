@@ -1,0 +1,42 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:26:15.559Z",
+    "serviceName": "LinkedIn",
+    "sourceDocuments": [
+      {
+        "id": "legal-l-api-terms-of-use",
+        "fetch": "https://www.linkedin.com/legal/l/api-terms-of-use",
+        "select": "main",
+        "remove": ".social-share",
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "59a4cb2df7d15a1164c99637ea2e554d4bc3556d"
+      },
+      {
+        "id": "legal-l-marketing-api-terms",
+        "fetch": "https://www.linkedin.com/legal/l/marketing-api-terms",
+        "select": "main",
+        "remove": ".social-share",
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "b7cb084f2515f02408eae4edb6031a802b8f26be"
+      },
+      {
+        "id": "legal-l-live-events-api-terms",
+        "fetch": "https://www.linkedin.com/legal/l/live-events-api-terms",
+        "select": "main",
+        "remove": ".social-share",
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "53c52226ef7234c2365983250e07a6d280686ec3"
+      }
+    ]
+  }
+}
