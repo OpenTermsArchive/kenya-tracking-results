@@ -1,0 +1,57 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:27:08.446Z",
+    "serviceName": "Telegram",
+    "sourceDocuments": [
+      {
+        "id": "privacy",
+        "fetch": "https://telegram.org/privacy",
+        "select": "#dev_page_content_wrap",
+        "remove": [
+          ".dev_page_bread_crumbs",
+          ".dev_side_nav_wrap",
+          ".anchor"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "fa848cc468aba4b71711dd7ff250ecaf70153215"
+      },
+      {
+        "id": "privacy-tpa",
+        "fetch": "https://telegram.org/privacy-tpa",
+        "select": "#dev_page_content_wrap",
+        "remove": [
+          ".dev_page_bread_crumbs",
+          ".dev_side_nav_wrap",
+          ".anchor"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "af00a6c74b10bb950d488cc296ff9f4670165d93"
+      },
+      {
+        "id": "privacy-gmailbot",
+        "fetch": "https://telegram.org/privacy/gmailbot",
+        "select": "#dev_page_content_wrap",
+        "remove": [
+          ".dev_page_bread_crumbs",
+          ".dev_side_nav_wrap",
+          ".anchor"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "9e996d6f326fabb4c85dd74d1dbf2acf973e3680"
+      },
+      {
+        "id": "privacy-youtubebot",
+        "fetch": "https://telegram.org/privacy/youtubebot",
+        "select": "#dev_page_content_wrap",
+        "remove": [
+          ".dev_page_bread_crumbs",
+          ".dev_side_nav_wrap",
+          ".anchor"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "026a75a14c037931f06e3820714b8a4f06860781"
+      }
+    ]
+  }
+}
