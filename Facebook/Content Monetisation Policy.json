@@ -1,0 +1,67 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T22:59:01.361Z",
+    "serviceName": "Facebook",
+    "sourceDocuments": [
+      {
+        "id": "business-help-1348682518563619",
+        "fetch": "https://www.facebook.com/business/help/1348682518563619?locale=en_GB",
+        "select": [
+          "#redesign-headers",
+          "#faq-page"
+        ],
+        "remove": [
+          "#GBMRelatedLinksSideRoot",
+          "#left-sidenav",
+          "[href=\"#\"]",
+          ".img",
+          "img"
+        ],
+        "filter": [
+          "renderBusinessHelpLazyCards",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "5fb66177a976c6cf40a9d21d78ef9d799853517c"
+      },
+      {
+        "id": "business-help-169845596919485",
+        "fetch": "https://www.facebook.com/business/help/169845596919485?locale=en_GB",
+        "select": [
+          "#redesign-headers",
+          "#faq-page"
+        ],
+        "remove": [
+          "#GBMRelatedLinksSideRoot",
+          "#left-sidenav",
+          "[href=\"#\"]",
+          ".img",
+          "img"
+        ],
+        "filter": [
+          "renderBusinessHelpLazyCards",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "3a42cd7f60716e48d8c9fc80898987bb4273a418"
+      }
+    ]
+  }
+}
