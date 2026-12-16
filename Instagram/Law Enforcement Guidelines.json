@@ -1,0 +1,38 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:24:15.390Z",
+    "serviceName": "Instagram",
+    "sourceDocuments": [
+      {
+        "id": "494561080557017",
+        "fetch": "https://help.instagram.com/494561080557017?locale=en_GB",
+        "select": [
+          "#help-center-faq-page-container"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"], img",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])",
+          "#help-center-faq-page-container > div > div:has(h1) div:has(h1) ~ div:has([role=\"button\"]:not([aria-label]))"
+        ],
+        "filter": [
+          "expandHelpCenterExpandables",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "d43c4e08f4abec2bc3c16f8db01a37b21ba903dc"
+      }
+    ]
+  }
+}
