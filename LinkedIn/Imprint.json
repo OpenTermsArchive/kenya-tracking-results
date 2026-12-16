@@ -1,0 +1,20 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:26:18.310Z",
+    "serviceName": "LinkedIn",
+    "sourceDocuments": [
+      {
+        "id": "legal-impressum",
+        "fetch": "https://www.linkedin.com/legal/impressum",
+        "select": "main",
+        "remove": ".banner__image-container",
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "8f5a581bef3cc58ea4106bd1f6d855c143b94cc2"
+      }
+    ]
+  }
+}
