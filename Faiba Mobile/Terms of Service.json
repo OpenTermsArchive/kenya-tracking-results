@@ -1,18 +1,18 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-07T22:30:30.590Z",
+    "date": "2026-12-16T23:01:44.830Z",
     "serviceName": "Faiba Mobile",
     "sourceDocuments": [
       {
-        "id": "themes-jtl-assets-docs-mobile-terms",
-        "fetch": "https://jtl.co.ke/themes/jtl/assets/docs/mobile-terms.pdf",
-        "mimeType": null,
-        "snapshotId": null
+        "id": "legal-mobile-terms",
+        "fetch": "https://jtl.co.ke/legal/mobile-terms",
+        "select": [
+          "article"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "5f4384605dd4ff6bb2f11b42ccc1e921ec5941e9"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 404 when trying to fetch 'https://jtl.co.ke/themes/jtl/assets/docs/mobile-terms.pdf'"
     ]
   }
 }
