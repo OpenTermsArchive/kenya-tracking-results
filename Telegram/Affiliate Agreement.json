@@ -1,0 +1,21 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:27:15.700Z",
+    "serviceName": "Telegram",
+    "sourceDocuments": [
+      {
+        "id": "tos-affiliate-program",
+        "fetch": "https://telegram.org/tos/affiliate-program",
+        "select": "#dev_page_content_wrap",
+        "remove": [
+          ".dev_page_bread_crumbs",
+          ".dev_side_nav_wrap",
+          ".anchor"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "8021b655eadd02604fd4b9a755b95982716e4e78"
+      }
+    ]
+  }
+}
