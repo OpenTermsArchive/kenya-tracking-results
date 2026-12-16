@@ -1,0 +1,25 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:27:36.010Z",
+    "serviceName": "WhatsApp",
+    "sourceDocuments": [
+      {
+        "id": "legal-terms-of-service",
+        "fetch": "https://www.whatsapp.com/legal/terms-of-service?locale=en_GB",
+        "select": "#content-wrapper",
+        "remove": "[href='#top-of-page']",
+        "mimeType": "text/html",
+        "snapshotId": "8907648d1a1d0d7b926ff019688cad6b23c87732"
+      },
+      {
+        "id": "legal-channels-terms-of-service",
+        "fetch": "https://www.whatsapp.com/legal/channels-terms-of-service?locale=en_GB",
+        "select": "#content-wrapper",
+        "remove": "[href='#top-of-page']",
+        "mimeType": "text/html",
+        "snapshotId": "20f89a5ea8e16798f6cfc428b17bb0bf11f6d797"
+      }
+    ]
+  }
+}
