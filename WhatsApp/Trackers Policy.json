@@ -1,0 +1,17 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:28:27.049Z",
+    "serviceName": "WhatsApp",
+    "sourceDocuments": [
+      {
+        "id": "legal-cookies",
+        "fetch": "https://www.whatsapp.com/legal/cookies?locale=en_GB",
+        "select": "#content-wrapper",
+        "remove": "[href='#top-of-page']",
+        "mimeType": "text/html",
+        "snapshotId": "92a574535d670c93355162ec5a313c2d404c8e5e"
+      }
+    ]
+  }
+}
