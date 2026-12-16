@@ -1,0 +1,16 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:30:18.812Z",
+    "serviceName": "X",
+    "sourceDocuments": [
+      {
+        "id": "en-tos",
+        "fetch": "https://x.com/en/tos",
+        "select": "main",
+        "mimeType": "text/html",
+        "snapshotId": "81ebbe707ac6ebec242929a071613d21db88797f"
+      }
+    ]
+  }
+}
