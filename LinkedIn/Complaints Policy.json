@@ -1,0 +1,37 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:25:49.708Z",
+    "serviceName": "LinkedIn",
+    "sourceDocuments": [
+      {
+        "id": "help-linkedin-answer-a1441505",
+        "fetch": "https://www.linkedin.com/help/linkedin/answer/a1441505/",
+        "select": "main",
+        "remove": [
+          ".article-details-content__aside",
+          "[data-test-selector=\"relativeTime-container\"]"
+        ],
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "b523fcaa8c5e1a3f58d9c048566bcdd6f9f1206e"
+      },
+      {
+        "id": "help-linkedin-answer-a6875998",
+        "fetch": "https://www.linkedin.com/help/linkedin/answer/a6875998/",
+        "select": "main",
+        "remove": [
+          ".article-details-content__aside",
+          "[data-test-selector=\"relativeTime-container\"]"
+        ],
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "6394eabab0c9c120a6d1e0761c033a60873e7638"
+      }
+    ]
+  }
+}
