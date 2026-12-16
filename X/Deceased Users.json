@@ -1,0 +1,21 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:31:29.069Z",
+    "serviceName": "X",
+    "sourceDocuments": [
+      {
+        "id": "en-rules-and-policies-contact-x-about-a-deceased-family-members-account",
+        "fetch": "https://help.x.com/en/rules-and-policies/contact-x-about-a-deceased-family-members-account",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "8eec34368bb266b438e53c0a96307c6f2fc0fa3f"
+      }
+    ]
+  }
+}
