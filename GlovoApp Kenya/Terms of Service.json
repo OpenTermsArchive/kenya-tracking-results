@@ -1,24 +1,18 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-14T22:30:51.391Z",
+    "date": "2026-12-16T23:01:54.031Z",
     "serviceName": "GlovoApp Kenya",
     "sourceDocuments": [
       {
-        "id": "docs-en-legal-terms",
-        "fetch": "https://glovoapp.com/docs/en/legal/terms/?country=ke",
+        "id": "en-ke-terms",
+        "fetch": "https://docs.glovoapp.com/en/ke/terms/",
         "select": [
-          "#legal_content_1"
-        ],
-        "remove": [
-          "#country-selector"
+          "main"
         ],
         "mimeType": "text/html",
-        "snapshotId": "34305327660edd1e6d1a007a949eb35800f2ea1e"
+        "snapshotId": "980426f9623ea43a981d5a1a53e0359c598ae616"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \"[\"#legal_content_1\"]\" has no match in the web page at 'https://glovoapp.com/docs/en/legal/terms/?country=ke'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
