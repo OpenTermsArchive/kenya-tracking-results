@@ -1,0 +1,33 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:03:28.826Z",
+    "serviceName": "Instagram",
+    "sourceDocuments": [
+      {
+        "id": "privacy-policy-printable",
+        "fetch": "https://mbasic.facebook.com/privacy/policy/printable/?locale=en_GB",
+        "select": [
+          "#root"
+        ],
+        "remove": [
+          "img",
+          "[href=\"#\"]",
+          "[aria-label=\"Watch video\"]",
+          "[href^=\"#annotation-\"]"
+        ],
+        "filter": [
+          {
+            "removeQueryParams": [
+              "h",
+              "locale2"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "d93a8a9c010f4b477617c44582d8cc8d0cc65695"
+      }
+    ]
+  }
+}
