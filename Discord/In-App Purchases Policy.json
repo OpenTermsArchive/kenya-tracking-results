@@ -1,0 +1,72 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T22:32:50.530Z",
+    "serviceName": "Discord",
+    "sourceDocuments": [
+      {
+        "id": "terms-paid-services-terms",
+        "fetch": "https://discord.com/terms/paid-services-terms",
+        "select": [
+          ".section-rich"
+        ],
+        "remove": [
+          ".archived-link",
+          ".link-terms"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "4e178fc517a948f615dbb8e82653058f1172734a"
+      },
+      {
+        "id": "hc-en-us-articles-360012668071-Refund-Policy",
+        "fetch": "https://support.discord.com/hc/en-us/articles/360012668071-Refund-Policy",
+        "select": [
+          ".article-body"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "93968cfaa23cc0ba3358eeb4aa98b5991399cdd8"
+      },
+      {
+        "id": "hc-en-us-articles-26600878251159-Chargebacks-FAQ",
+        "fetch": "https://support.discord.com/hc/en-us/articles/26600878251159-Chargebacks-FAQ",
+        "select": [
+          ".article-body"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "3b92f824e6003f006fa7d732195cf51e4482a98b"
+      },
+      {
+        "id": "hc-en-us-articles-34215382204567-Early-Fraud-Warning-EFW-Suspensions-FAQ",
+        "fetch": "https://support.discord.com/hc/en-us/articles/34215382204567-Early-Fraud-Warning-EFW-Suspensions-FAQ",
+        "select": [
+          ".article-body"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "4d0de70a74fbe36f1b8b0cddea7686cc0e3e6b89"
+      },
+      {
+        "id": "hc-en-us-articles-34379888490135-Fraudulent-Charge-Suspension-FAQ",
+        "fetch": "https://support.discord.com/hc/en-us/articles/34379888490135-Fraudulent-Charge-Suspension-FAQ",
+        "select": [
+          ".article-body"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "07f552155c47bf9146222966871bd986096d8dc7"
+      },
+      {
+        "id": "hc-en-us-articles-34380260108951-Unauthorized-Transactions-Suspension-FAQ",
+        "fetch": "https://support.discord.com/hc/en-us/articles/34380260108951-Unauthorized-Transactions-Suspension-FAQ",
+        "select": [
+          ".article-body"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "975f71d2a1da5ee1bee9095483c52b4f3579a113"
+      }
+    ]
+  }
+}
