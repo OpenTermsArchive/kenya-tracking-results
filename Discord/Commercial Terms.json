@@ -1,0 +1,79 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T22:33:43.738Z",
+    "serviceName": "Discord",
+    "sourceDocuments": [
+      {
+        "id": "hc-en-us-articles-41619407434391-Discord-Self-Service-Advertising-Terms",
+        "fetch": "https://support.discord.com/hc/en-us/articles/41619407434391-Discord-Self-Service-Advertising-Terms",
+        "select": [
+          ".article-body"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "75a16dfe5e83333f6c15f47ff611254efdc47d30"
+      },
+      {
+        "id": "hc-en-us-articles-37892277653399-Discord-Advertising-Terms",
+        "fetch": "https://support.discord.com/hc/en-us/articles/37892277653399-Discord-Advertising-Terms",
+        "select": [
+          ".article-body"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "bb4c0270ad01dfb91beff4c025de646935550063"
+      },
+      {
+        "id": "hc-en-us-articles-37892083330583-Custom-Audience-Terms",
+        "fetch": "https://support.discord.com/hc/en-us/articles/37892083330583-Custom-Audience-Terms",
+        "select": [
+          ".article-body"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "9dce8202f71fe38cb12c44f5f1eba8f24bab5ed2"
+      },
+      {
+        "id": "hc-en-us-articles-37892056948759-Attribution-Measurement-Terms",
+        "fetch": "https://support.discord.com/hc/en-us/articles/37892056948759-Attribution-Measurement-Terms",
+        "select": [
+          ".article-body"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "ac02b993b27e2bf87c83e0b35acc96676b26f568"
+      },
+      {
+        "id": "hc-en-us-articles-37866689137431-Advertising-Business-Service-Terms",
+        "fetch": "https://support.discord.com/hc/en-us/articles/37866689137431-Advertising-Business-Service-Terms",
+        "select": [
+          ".article-body"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "98de3db21285b1a87bd9f9bb887230298bcad92c"
+      },
+      {
+        "id": "hc-en-us-articles-28455100031511-Discord-Advertising-IAB-Addendum",
+        "fetch": "https://support.discord.com/hc/en-us/articles/28455100031511-Discord-Advertising-IAB-Addendum",
+        "select": [
+          ".article-body"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "799f7959edb7a42425b2add2d765915669a7c728"
+      },
+      {
+        "id": "hc-en-us-articles-41618861207959-Events-API-Terms",
+        "fetch": "https://support.discord.com/hc/en-us/articles/41618861207959-Events-API-Terms",
+        "select": [
+          ".article-body"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "a869410aa2300d0c035423a20d8ae23180bd5a83"
+      }
+    ]
+  }
+}
