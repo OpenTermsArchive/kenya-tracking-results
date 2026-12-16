@@ -1,0 +1,490 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:38:42.782Z",
+    "serviceName": "X",
+    "sourceDocuments": [
+      {
+        "id": "en-rules-and-policies-x-rules",
+        "fetch": "https://help.x.com/en/rules-and-policies/x-rules",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "de06afdf78aa8909374474fb1953bc1f1542fc58"
+      },
+      {
+        "id": "en-rules-and-policies-violent-content",
+        "fetch": "https://help.x.com/en/rules-and-policies/violent-content",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "ce70f1659fe8b4c4f5c3b87442c31d754fa0f1b1"
+      },
+      {
+        "id": "en-rules-and-policies-violent-entities",
+        "fetch": "https://help.x.com/en/rules-and-policies/violent-entities",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "17b0a013d4816c8a3d9f42e4f2c8de244203470f"
+      },
+      {
+        "id": "en-rules-and-policies-child-safety",
+        "fetch": "https://help.x.com/en/rules-and-policies/child-safety",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "927915bdff32c43ba978ba694d48e79a4b2ac543"
+      },
+      {
+        "id": "en-rules-and-policies-abusive-behavior",
+        "fetch": "https://help.x.com/en/rules-and-policies/abusive-behavior",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "14b366c58b9900bfb37a17c8a1b65e65d4063878"
+      },
+      {
+        "id": "en-rules-and-policies-hateful-conduct-policy",
+        "fetch": "https://help.x.com/en/rules-and-policies/hateful-conduct-policy",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "bdefa457f3880988404724bdc049dda763fcf366"
+      },
+      {
+        "id": "en-rules-and-policies-perpetrators-of-violent-attacks",
+        "fetch": "https://help.x.com/en/rules-and-policies/perpetrators-of-violent-attacks",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "e7b7359e77e57757ef103bcb45221472b0e94086"
+      },
+      {
+        "id": "en-rules-and-policies-glorifying-self-harm",
+        "fetch": "https://help.x.com/en/rules-and-policies/glorifying-self-harm",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "2d5b627b6fb6ad3fa28c1ca4a94adc34315ea8fc"
+      },
+      {
+        "id": "en-rules-and-policies-adult-content",
+        "fetch": "https://help.x.com/en/rules-and-policies/adult-content",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "48d8f3287f79e6a9389458f5c4228039249305f7"
+      },
+      {
+        "id": "en-rules-and-policies-shopping-policies",
+        "fetch": "https://help.x.com/en/rules-and-policies/shopping-policies",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "c586d943efdeff9b69eb5d6558c33ec65739fc11"
+      },
+      {
+        "id": "en-rules-and-policies-personal-information",
+        "fetch": "https://help.x.com/en/rules-and-policies/personal-information",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "efb0f371f4777be5c766247a36b26659bc5ec888"
+      },
+      {
+        "id": "en-rules-and-policies-intimate-media",
+        "fetch": "https://help.x.com/en/rules-and-policies/intimate-media",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "5ace75b7949b19cce95d850f971c5020a02b595e"
+      },
+      {
+        "id": "en-rules-and-policies-authenticity",
+        "fetch": "https://help.x.com/en/rules-and-policies/authenticity",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "296024c9004d0edaa39284dda5417f618c0d22f1"
+      },
+      {
+        "id": "en-rules-and-policies-election-integrity-policy",
+        "fetch": "https://help.x.com/en/rules-and-policies/election-integrity-policy",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "ff65571e1ad0e0edb1f30003b8ba33962c7e349c"
+      },
+      {
+        "id": "en-rules-and-policies-x-trademark-policy",
+        "fetch": "https://help.x.com/en/rules-and-policies/x-trademark-policy",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "79cfea02cb63ea9fbd484350cfd88ad87442c842"
+      },
+      {
+        "id": "en-rules-and-policies-x-username-squatting",
+        "fetch": "https://help.x.com/en/rules-and-policies/x-username-squatting",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "904ae74f4538a91050744bf8a3e068dc5aa0c819"
+      },
+      {
+        "id": "en-rules-and-policies-abusive-profile",
+        "fetch": "https://help.x.com/en/rules-and-policies/abusive-profile",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "a7bb79aa9ba622f65a65e51103da59d9c401419d"
+      },
+      {
+        "id": "en-rules-and-policies-automated-claims-policy",
+        "fetch": "https://help.x.com/en/rules-and-policies/automated-claims-policy",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "54b3ef15a7922ad7bdb0f33478feba32ef1ca184"
+      },
+      {
+        "id": "en-rules-and-policies-counterfeit-goods-policy",
+        "fetch": "https://help.x.com/en/rules-and-policies/counterfeit-goods-policy",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "0e2cc813339d92d00f91d97e5dcd6c3854258086"
+      },
+      {
+        "id": "en-rules-and-policies-public-interest",
+        "fetch": "https://help.x.com/en/rules-and-policies/public-interest",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "c0ca581fa0ad963340613eb1a71257ad0c8433b9"
+      },
+      {
+        "id": "en-rules-and-policies-x-limits",
+        "fetch": "https://help.x.com/en/rules-and-policies/x-limits",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "3646d67c0583fb9bc5ea7ae249267068156ca20a"
+      },
+      {
+        "id": "en-rules-and-policies-x-reach-limited",
+        "fetch": "https://help.x.com/en/rules-and-policies/x-reach-limited",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "1b6a5a9b9195430389e965b5bc9d094f9ff651f8"
+      },
+      {
+        "id": "en-rules-and-policies-enforcement-options",
+        "fetch": "https://help.x.com/en/rules-and-policies/enforcement-options",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "91e829b32953dc8593293fdf9b1394659337d62f"
+      },
+      {
+        "id": "en-rules-and-policies-x-moments-guidelines-and-principles",
+        "fetch": "https://help.x.com/en/rules-and-policies/x-moments-guidelines-and-principles",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "53e0d6232021b902d45d2aca8aa096500ce7619d"
+      },
+      {
+        "id": "en-rules-and-policies-fair-use-policy",
+        "fetch": "https://help.x.com/en/rules-and-policies/fair-use-policy",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "8f3e73df518dea075e0896a8c519d471f0220548"
+      },
+      {
+        "id": "en-rules-and-policies-enforcement-philosophy",
+        "fetch": "https://help.x.com/en/rules-and-policies/enforcement-philosophy",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "5f6884bb5954f83df756089eb6cfea900ac9cf94"
+      },
+      {
+        "id": "en-rules-and-policies-media-literacy-plan",
+        "fetch": "https://help.x.com/en/rules-and-policies/media-literacy-plan",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "701dd4d3adb6ba10bde590df8b8b7b30ec2088af"
+      },
+      {
+        "id": "en-rules-and-policies-illegal-regulated-behaviors",
+        "fetch": "https://help.x.com/en/rules-and-policies/illegal-regulated-behaviors",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "e0c9c7cd9e9d50695c52302e6d8e3aef1276ff0b"
+      },
+      {
+        "id": "en-rules-and-policies-x-automation",
+        "fetch": "https://help.x.com/en/rules-and-policies/x-automation",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "27698a85a0f15113013339e6921f941c11e093b7"
+      },
+      {
+        "id": "en-rules-and-policies-x-contest-rules",
+        "fetch": "https://help.x.com/en/rules-and-policies/x-contest-rules",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "fef20cb96c083593d87ebd9d4e2a45e00c244275"
+      },
+      {
+        "id": "en-rules-and-policies-paid-partnerships-policy",
+        "fetch": "https://help.x.com/en/rules-and-policies/paid-partnerships-policy",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "a1085dc399dfa76694109660c0d90e4c24b58ad6"
+      },
+      {
+        "id": "en-rules-and-policies-x-search-policies",
+        "fetch": "https://help.x.com/en/rules-and-policies/x-search-policies",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "1bb8f10b8b4f74cab8997391a268d6e3c286d3a3"
+      },
+      {
+        "id": "en-rules-and-policies-x-rules-and-best-practices",
+        "fetch": "https://help.x.com/en/rules-and-policies/x-rules-and-best-practices",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "96900ebdbb4e4c43d67af853fc7b376f0c698870"
+      },
+      {
+        "id": "en-rules-and-policies-notices-on-x",
+        "fetch": "https://help.x.com/en/rules-and-policies/notices-on-x",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "filter": [
+          "removeImages"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "db5f06d35a8a69b0f10fe831134f353ee50a9ed6"
+      },
+      {
+        "id": "en-rules-and-policies-inactive-x-accounts",
+        "fetch": "https://help.x.com/en/rules-and-policies/inactive-x-accounts",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "96c0987ac80bb1b501d8ff4750bda0755f179baa"
+      },
+      {
+        "id": "en-rules-and-policies-profile-labels",
+        "fetch": "https://help.x.com/en/rules-and-policies/profile-labels",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "filter": [
+          "removeImages"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "3a3cf4ee047fd3af6b254e7f8a973c03811c102b"
+      },
+      {
+        "id": "en-rules-and-policies-verification-policy",
+        "fetch": "https://help.x.com/en/rules-and-policies/verification-policy",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "97421e8b906a9b2d3dd37d9fa56896c6c4f0dd1e"
+      },
+      {
+        "id": "en-rules-and-policies-x-report-violation",
+        "fetch": "https://help.x.com/en/rules-and-policies/x-report-violation",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "9b2f28b79c0e199ff93307dab1f676640b04ea9e"
+      },
+      {
+        "id": "en-using-x-parental-consent",
+        "fetch": "https://help.x.com/en/using-x/parental-consent",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "40267bedbb16eb2a48d6044b024f1478a3b9366d"
+      }
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.x.com/en/rules-and-policies/perpetrators-of-violent-attacks'",
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://help.x.com/en/rules-and-policies/enforcement-philosophy'",
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://help.x.com/en/rules-and-policies/x-contest-rules'"
+      ]
+    }
+  }
+}
