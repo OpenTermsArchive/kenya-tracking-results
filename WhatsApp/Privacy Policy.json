@@ -1,0 +1,45 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:28:22.474Z",
+    "serviceName": "WhatsApp",
+    "sourceDocuments": [
+      {
+        "id": "legal-privacy-policy",
+        "fetch": "https://www.whatsapp.com/legal/privacy-policy?locale=en_GB",
+        "select": "#content-wrapper",
+        "remove": [
+          "[href='#top-of-page']",
+          "img"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "bdf5357dd536b804f0474c5f341e9e0df1fd85be"
+      },
+      {
+        "id": "legal-channels-privacy-policy",
+        "fetch": "https://www.whatsapp.com/legal/channels-privacy-policy?locale=en_GB",
+        "select": "#content-wrapper",
+        "remove": [
+          "[href='#top-of-page']",
+          "img"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "25e61a799b825ba850128895c4554d16d1850091"
+      },
+      {
+        "id": "legal-data-privacy-framework",
+        "fetch": "https://www.whatsapp.com/legal/data-privacy-framework?locale=en_GB",
+        "select": "#content-wrapper",
+        "remove": [
+          "[href='#top-of-page']",
+          "img"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "4dd64d1aa045aa30c65eb21099a73b87cc2ea5f5"
+      }
+    ]
+  }
+}
