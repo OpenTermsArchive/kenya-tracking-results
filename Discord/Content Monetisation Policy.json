@@ -1,0 +1,29 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T22:32:58.477Z",
+    "serviceName": "Discord",
+    "sourceDocuments": [
+      {
+        "id": "hc-en-us-articles-10575066024983-Monetization-Policy",
+        "fetch": "https://support.discord.com/hc/en-us/articles/10575066024983-Monetization-Policy",
+        "select": [
+          ".article-body"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "2eea34c88e28aa9f5e31990ceb21b66f08b2a479"
+      },
+      {
+        "id": "hc-en-us-articles-5330075836311-Monetization-Terms",
+        "fetch": "https://support.discord.com/hc/en-us/articles/5330075836311-Monetization-Terms",
+        "select": [
+          ".article-body"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "1d9336552eec358182ef63562092b3d126dd5e5c"
+      }
+    ]
+  }
+}
