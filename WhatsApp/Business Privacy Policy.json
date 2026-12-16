@@ -1,0 +1,16 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:28:24.445Z",
+    "serviceName": "WhatsApp",
+    "sourceDocuments": [
+      {
+        "id": "legal-business-app-privacy-policy",
+        "fetch": "https://www.whatsapp.com/legal/business-app-privacy-policy?locale=en_GB",
+        "select": "#content-wrapper",
+        "mimeType": "text/html",
+        "snapshotId": "135e17a7af63b26fddeb4ea5bf01dfc69be0e76f"
+      }
+    ]
+  }
+}
