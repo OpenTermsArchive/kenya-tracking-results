@@ -1,0 +1,20 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:11:47.579Z",
+    "serviceName": "Instagram",
+    "sourceDocuments": [
+      {
+        "id": "policy",
+        "fetch": "https://humanrights.fb.com/policy/",
+        "select": "main",
+        "remove": [
+          "[role=\"img\"]"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "2141c7d42eb17afbd3a265ea321856b8cb81ee93"
+      }
+    ]
+  }
+}
