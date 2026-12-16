@@ -1,0 +1,69 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:25:08.576Z",
+    "serviceName": "LinkedIn",
+    "sourceDocuments": [
+      {
+        "id": "legal-user-agreement-summary",
+        "fetch": "https://www.linkedin.com/legal/user-agreement-summary",
+        "select": "main",
+        "remove": [
+          ".banner__image-container",
+          ".article-details-content__aside",
+          "[data-test-selector=\"relativeTime-container\"]"
+        ],
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "3c56da43006776e7b3c823b365800362af72fe15"
+      },
+      {
+        "id": "legal-user-agreement",
+        "fetch": "https://www.linkedin.com/legal/user-agreement",
+        "select": "main",
+        "remove": [
+          ".banner__image-container",
+          ".article-details-content__aside",
+          "[data-test-selector=\"relativeTime-container\"]"
+        ],
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "36bbde3ce52ac16621939a5cd946ec5fe6e64d1c"
+      },
+      {
+        "id": "legal-eula",
+        "fetch": "https://www.linkedin.com/legal/eula",
+        "select": "main",
+        "remove": [
+          ".banner__image-container",
+          ".article-details-content__aside",
+          "[data-test-selector=\"relativeTime-container\"]"
+        ],
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "44bc39a03ad2d43e87dfea98224ec8c23cc10c3e"
+      },
+      {
+        "id": "help-linkedin-answer-a1379064",
+        "fetch": "https://www.linkedin.com/help/linkedin/answer/a1379064/",
+        "select": "main",
+        "remove": [
+          ".banner__image-container",
+          ".article-details-content__aside",
+          "[data-test-selector=\"relativeTime-container\"]"
+        ],
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "6f4e6ead0d344fc9b6509f71b244cdea97944191"
+      }
+    ]
+  }
+}
