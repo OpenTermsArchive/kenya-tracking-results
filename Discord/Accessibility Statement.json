@@ -1,0 +1,21 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T22:33:55.329Z",
+    "serviceName": "Discord",
+    "sourceDocuments": [
+      {
+        "id": "accessibility-statement",
+        "fetch": "https://discord.com/accessibility-statement",
+        "select": [
+          ".section.offwhite"
+        ],
+        "remove": [
+          ".stage-gallery"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "04f5f29038597bbe0224110a8e6651acfe34fe1b"
+      }
+    ]
+  }
+}
