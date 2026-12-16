@@ -1,0 +1,109 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:30:35.731Z",
+    "serviceName": "X",
+    "sourceDocuments": [
+      {
+        "id": "developer-terms-agreement",
+        "fetch": "https://docs.x.com/developer-terms/agreement",
+        "select": "#content-area",
+        "remove": [
+          "button",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "9784cb42528d88f22e23a692a124a536e27cde06"
+      },
+      {
+        "id": "developer-terms-policy",
+        "fetch": "https://docs.x.com/developer-terms/policy",
+        "select": "#content-area",
+        "remove": [
+          "button",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "2e6dee3fa641d3ac578e3967c356208cdbf7037a"
+      },
+      {
+        "id": "developer-terms-restricted-use-cases",
+        "fetch": "https://docs.x.com/developer-terms/restricted-use-cases",
+        "select": "#content-area",
+        "remove": [
+          "button",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "6556549ef8fd5aa7bad202157564d50a83323963"
+      },
+      {
+        "id": "developer-terms-geo-guidelines",
+        "fetch": "https://docs.x.com/developer-terms/geo-guidelines",
+        "select": "#content-area",
+        "remove": [
+          "button",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "c6b69ef5322e35f547a6d78a06237df24c4bbf86"
+      },
+      {
+        "id": "developer-terms-ads-api-agreement",
+        "fetch": "https://docs.x.com/developer-terms/ads-api-agreement",
+        "select": "#content-area",
+        "remove": [
+          "button",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "609dd4dbf9dd9c0573231b6a393ffda68125dba2"
+      },
+      {
+        "id": "developer-terms-display-requirements",
+        "fetch": "https://docs.x.com/developer-terms/display-requirements",
+        "select": "#content-area",
+        "remove": [
+          "button",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "4d655399780f444d9ccc8b5f80d021fe9cca0ec4"
+      },
+      {
+        "id": "developer-terms-reply-requirements",
+        "fetch": "https://docs.x.com/developer-terms/reply-requirements",
+        "select": "#content-area",
+        "remove": [
+          "button",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "40476879c88430124108d54753932e5cc4106d96"
+      },
+      {
+        "id": "developer-terms-ppu-agreement",
+        "fetch": "https://docs.x.com/developer-terms/ppu-agreement",
+        "select": "#content-area",
+        "remove": [
+          "button",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "b332f6c6ecb09efad244f3d229e3540b76d94d16"
+      },
+      {
+        "id": "en-rules-and-policies-x-api",
+        "fetch": "https://help.x.com/en/rules-and-policies/x-api",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "7c7f5fb45bc7194d4675be1378cebbfaf80070fa"
+      }
+    ]
+  }
+}
