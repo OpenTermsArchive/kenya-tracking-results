@@ -1,0 +1,19 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:26:10.178Z",
+    "serviceName": "LinkedIn",
+    "sourceDocuments": [
+      {
+        "id": "legal-l-mediation-service-providers",
+        "fetch": "https://www.linkedin.com/legal/l/mediation-service-providers",
+        "select": "main",
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "342e8e0fe3d2defe56f6bd116b79632dd69c59ab"
+      }
+    ]
+  }
+}
