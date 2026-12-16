@@ -1,0 +1,23 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T22:30:12.926Z",
+    "serviceName": "#Payless",
+    "sourceDocuments": [
+      {
+        "id": "privacy-policy",
+        "fetch": "https://payless.africa/privacy-policy/",
+        "select": [
+          ".page-content"
+        ],
+        "remove": [
+          ".hidden",
+          "footer",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "c2a93ae93ae5912ef9492883f09b4f3a94c36ebd"
+      }
+    ]
+  }
+}
