@@ -1,0 +1,51 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:25:52.172Z",
+    "serviceName": "LinkedIn",
+    "sourceDocuments": [
+      {
+        "id": "help-linkedin-answer-a554240",
+        "fetch": "https://www.linkedin.com/help/linkedin/answer/a554240/",
+        "select": "main",
+        "remove": [
+          ".article-details-content__aside",
+          "[data-test-selector=\"relativeTime-container\"]"
+        ],
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "11ed9b8aebc14c1157e37c6f228ee5d701ade0da"
+      },
+      {
+        "id": "help-linkedin-answer-a570528",
+        "fetch": "https://www.linkedin.com/help/linkedin/answer/a570528/",
+        "select": "main",
+        "remove": [
+          ".article-details-content__aside",
+          "[data-test-selector=\"relativeTime-container\"]"
+        ],
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "d6ba37f158c80458d0654442d2fcaa66908bad0b"
+      },
+      {
+        "id": "help-linkedin-answer-a568503",
+        "fetch": "https://www.linkedin.com/help/linkedin/answer/a568503/",
+        "select": "main",
+        "remove": [
+          ".article-details-content__aside",
+          "[data-test-selector=\"relativeTime-container\"]"
+        ],
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "919ac2c2f694e8cdc0a48aa9803812a2a657debc"
+      }
+    ]
+  }
+}
