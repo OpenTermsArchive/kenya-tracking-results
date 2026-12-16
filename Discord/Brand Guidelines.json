@@ -1,0 +1,22 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T22:33:12.202Z",
+    "serviceName": "Discord",
+    "sourceDocuments": [
+      {
+        "id": "branding",
+        "fetch": "https://discord.com/branding",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          ".footer_new",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "d107ec2c42fe35b8010dcf95783c474e3910728a"
+      }
+    ]
+  }
+}
