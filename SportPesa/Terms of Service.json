@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:26:54.399Z",
+    "serviceName": "SportPesa",
+    "sourceDocuments": [
+      {
+        "id": "terms_and_conditions",
+        "fetch": "https://www.ke.sportpesa.com/terms_and_conditions",
+        "select": [
+          ".text-content"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "b5e1b8d9b73d5d72720bf4b724056f729e6ed86d"
+      }
+    ]
+  }
+}
