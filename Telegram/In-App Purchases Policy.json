@@ -1,0 +1,33 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:27:14.190Z",
+    "serviceName": "Telegram",
+    "sourceDocuments": [
+      {
+        "id": "tos-stars",
+        "fetch": "https://telegram.org/tos/stars",
+        "select": "#dev_page_content_wrap",
+        "remove": [
+          ".dev_page_bread_crumbs",
+          ".dev_side_nav_wrap",
+          ".anchor"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "017b3a59147ff23d3970a7c8ca406aed6cba1c3c"
+      },
+      {
+        "id": "tos-third-party-payments",
+        "fetch": "https://telegram.org/tos/third-party-payments",
+        "select": "#dev_page_content_wrap",
+        "remove": [
+          ".dev_page_bread_crumbs",
+          ".dev_side_nav_wrap",
+          ".anchor"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "0c6c95f7b579149074c3ffa0b75bafa77e8c1ac4"
+      }
+    ]
+  }
+}
