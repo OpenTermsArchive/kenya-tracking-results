@@ -1,0 +1,66 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T22:30:51.679Z",
+    "serviceName": "Discord",
+    "sourceDocuments": [
+      {
+        "id": "terms",
+        "fetch": "https://discord.com/terms",
+        "select": [
+          ".section-rich"
+        ],
+        "remove": [
+          ".archived-link",
+          ".link-terms"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "ac1c74e6cd8393d2795e91b5db6459ff295e42ce"
+      },
+      {
+        "id": "hc-en-us-articles-360040724612-Why-is-Discord-asking-for-my-birthday",
+        "fetch": "https://support.discord.com/hc/en-us/articles/360040724612-Why-is-Discord-asking-for-my-birthday",
+        "select": [
+          ".article-body"
+        ],
+        "remove": [],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "3e30198cc0af71ab3589a01b8a96975b4742d336"
+      },
+      {
+        "id": "hc-en-us-articles-30326565624343-How-to-Confirm-Your-Age-Group-on-Discord",
+        "fetch": "https://support.discord.com/hc/en-us/articles/30326565624343-How-to-Confirm-Your-Age-Group-on-Discord",
+        "select": [
+          ".article-body"
+        ],
+        "remove": [],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "be43d2f7b85f2082ec1bc85b28ee478faf4957be"
+      },
+      {
+        "id": "hc-en-us-articles-212500837-How-to-Delete-your-Discord-Account",
+        "fetch": "https://support.discord.com/hc/en-us/articles/212500837-How-to-Delete-your-Discord-Account",
+        "select": [
+          ".article-body"
+        ],
+        "remove": [],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "48bd9f30f79495b949ab35d642b249d553bd22d7"
+      },
+      {
+        "id": "hc-en-us-articles-360004066391-How-Do-I-Disable-My-Account",
+        "fetch": "https://support.discord.com/hc/en-us/articles/360004066391-How-Do-I-Disable-My-Account",
+        "select": [
+          ".article-body"
+        ],
+        "remove": [],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "4cb5addc3a0d872dd5cd8c42bda3ab9bd09f28d4"
+      }
+    ]
+  }
+}
