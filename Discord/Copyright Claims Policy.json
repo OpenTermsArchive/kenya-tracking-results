@@ -1,0 +1,19 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T22:33:10.667Z",
+    "serviceName": "Discord",
+    "sourceDocuments": [
+      {
+        "id": "hc-en-us-articles-4410339349655-Discord-s-Copyright-IP-Policy",
+        "fetch": "https://support.discord.com/hc/en-us/articles/4410339349655-Discord-s-Copyright-IP-Policy",
+        "select": [
+          ".article-body"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "c06f467053f3661b41f06144c0032a7c4181838a"
+      }
+    ]
+  }
+}
