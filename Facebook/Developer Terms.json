@@ -1,0 +1,31 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T22:59:18.536Z",
+    "serviceName": "Facebook",
+    "sourceDocuments": [
+      {
+        "id": "terms",
+        "fetch": "https://developers.facebook.com/terms/?locale=en_GB",
+        "select": [
+          "[role=\"main\"]"
+        ],
+        "remove": [
+          "img"
+        ],
+        "filter": [
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "e25d180086a7d1351293e32184785bc973c1fe68"
+      }
+    ]
+  }
+}
