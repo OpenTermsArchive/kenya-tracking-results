@@ -1,0 +1,17 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:28:31.430Z",
+    "serviceName": "WhatsApp",
+    "sourceDocuments": [
+      {
+        "id": "legal-ip-policy",
+        "fetch": "https://www.whatsapp.com/legal/ip-policy?locale=en_GB",
+        "select": "#content-wrapper",
+        "remove": "[href='#top-of-page']",
+        "mimeType": "text/html",
+        "snapshotId": "d245387dc8771c486d64733b790a5601ccb9ebf2"
+      }
+    ]
+  }
+}
