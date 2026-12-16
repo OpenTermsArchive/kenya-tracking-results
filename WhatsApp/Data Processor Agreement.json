@@ -1,0 +1,30 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:28:30.202Z",
+    "serviceName": "WhatsApp",
+    "sourceDocuments": [
+      {
+        "id": "legal-business-data-processing-terms",
+        "fetch": "https://www.whatsapp.com/legal/business-data-processing-terms?locale=en_GB",
+        "select": "#content-wrapper",
+        "mimeType": "text/html",
+        "snapshotId": "1c86bd7b055d254ff69df8500cf9198992ff3ef1"
+      },
+      {
+        "id": "legal-business-data-security-terms",
+        "fetch": "https://www.whatsapp.com/legal/business-data-security-terms?locale=en_GB",
+        "select": "#content-wrapper",
+        "mimeType": "text/html",
+        "snapshotId": "87ccbb1006773a3fd48606f579ee8880d16b61ee"
+      },
+      {
+        "id": "legal-business-data-transfer-addendum",
+        "fetch": "https://www.whatsapp.com/legal/business-data-transfer-addendum?locale=en_GB",
+        "select": "#content-wrapper",
+        "mimeType": "text/html",
+        "snapshotId": "1d428c38c8072b955a9f5c10f02647f171b364d3"
+      }
+    ]
+  }
+}
