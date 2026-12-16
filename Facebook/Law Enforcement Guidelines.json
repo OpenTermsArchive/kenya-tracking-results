@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T22:58:15.250Z",
+    "serviceName": "Facebook",
+    "sourceDocuments": [
+      {
+        "id": "safety-communities-law-guidelines",
+        "fetch": "https://www.meta.com/safety/communities/law/guidelines/",
+        "select": [
+          {
+            "startBefore": ".heroText",
+            "endAfter": "#safetyCenterContentContainer"
+          }
+        ],
+        "remove": [
+          "img"
+        ],
+        "filter": [
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "d7793adc26fe0b4a79b91fd4d1d0cd5978d0168b"
+      }
+    ]
+  }
+}
