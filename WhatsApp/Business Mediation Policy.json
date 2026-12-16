@@ -1,0 +1,16 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:29:36.058Z",
+    "serviceName": "WhatsApp",
+    "sourceDocuments": [
+      {
+        "id": "legal-business-terms-p2b-mediation",
+        "fetch": "https://www.whatsapp.com/legal/business-terms/p2b-mediation?locale=en_GB",
+        "select": "#content-wrapper",
+        "mimeType": "text/html",
+        "snapshotId": "967420671b28582fea6172664f8cd7e7c5c4a0ed"
+      }
+    ]
+  }
+}
