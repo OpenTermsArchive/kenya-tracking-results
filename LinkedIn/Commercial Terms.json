@@ -1,0 +1,99 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:26:05.094Z",
+    "serviceName": "LinkedIn",
+    "sourceDocuments": [
+      {
+        "id": "legal-l-linkedin-pages-terms",
+        "fetch": "https://www.linkedin.com/legal/l/linkedin-pages-terms",
+        "select": "main",
+        "remove": [
+          ".banner__image-container",
+          ".article-details-content__aside",
+          "[data-test-selector=\"relativeTime-container\"]"
+        ],
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "1fb08ea6461035239aef15087309da8f119c05ef"
+      },
+      {
+        "id": "legal-sas-terms",
+        "fetch": "https://www.linkedin.com/legal/sas-terms",
+        "select": "main",
+        "remove": [
+          ".banner__image-container",
+          ".article-details-content__aside",
+          "[data-test-selector=\"relativeTime-container\"]"
+        ],
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "3deb9a24343f4508156a29194502df8a8cc28b4f"
+      },
+      {
+        "id": "legal-jobs-terms-conditions",
+        "fetch": "https://www.linkedin.com/legal/jobs-terms-conditions",
+        "select": "main",
+        "remove": [
+          ".banner__image-container",
+          ".article-details-content__aside",
+          "[data-test-selector=\"relativeTime-container\"]"
+        ],
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "621d46bdcccae7565b255a10144d5ce4b0db7bf9"
+      },
+      {
+        "id": "legal-l-jobs-policies",
+        "fetch": "https://www.linkedin.com/legal/l/jobs-policies",
+        "select": "main",
+        "remove": [
+          ".banner__image-container",
+          ".article-details-content__aside",
+          "[data-test-selector=\"relativeTime-container\"]"
+        ],
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "57adb5bb7a67d63859868d1df36b02141dc7181f"
+      },
+      {
+        "id": "help-linkedin-answer-a1358799",
+        "fetch": "https://www.linkedin.com/help/linkedin/answer/a1358799/",
+        "select": "main",
+        "remove": [
+          ".banner__image-container",
+          ".article-details-content__aside",
+          "[data-test-selector=\"relativeTime-container\"]"
+        ],
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "9a33a9e27172073f7617e54b384b86ad0da57216"
+      },
+      {
+        "id": "legal-contracting-entity-terms",
+        "fetch": "https://www.linkedin.com/legal/contracting-entity-terms",
+        "select": "main",
+        "remove": [
+          ".banner__image-container",
+          ".article-details-content__aside",
+          "[data-test-selector=\"relativeTime-container\"]"
+        ],
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "6f100f179e51c35772d544570b85c43f05eb6afd"
+      }
+    ]
+  }
+}
