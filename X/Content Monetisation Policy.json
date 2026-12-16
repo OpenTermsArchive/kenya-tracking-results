@@ -1,0 +1,33 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:35:50.542Z",
+    "serviceName": "X",
+    "sourceDocuments": [
+      {
+        "id": "en-rules-and-policies-content-monetization-standards",
+        "fetch": "https://help.x.com/en/rules-and-policies/content-monetization-standards",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "e0554b99da356ef5ea5c17832dcbd5e497b8d765"
+      },
+      {
+        "id": "en-rules-and-policies-content-monetization-policy",
+        "fetch": "https://help.x.com/en/rules-and-policies/content-monetization-policy",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "e1c0d1c6ae60759511b360c1317cf1e7f0379366"
+      }
+    ]
+  }
+}
