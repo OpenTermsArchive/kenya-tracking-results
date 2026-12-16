@@ -1,0 +1,20 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T10:43:43.234Z",
+    "serviceName": "Facebook",
+    "sourceDocuments": [
+      {
+        "id": "policy",
+        "fetch": "https://humanrights.fb.com/policy/",
+        "select": "main",
+        "remove": [
+          "[role=\"img\"]"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "d472cb668dbf051a5716a34589a564c9b1dabcf3"
+      }
+    ]
+  }
+}
