@@ -1,0 +1,33 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:31:24.374Z",
+    "serviceName": "X",
+    "sourceDocuments": [
+      {
+        "id": "en-for-our-partners-global-dpa",
+        "fetch": "https://privacy.x.com/en/for-our-partners/global-dpa",
+        "select": "main",
+        "remove": [
+          "footer",
+          "nav[aria-label=\"Breadcrumb\"]",
+          "aside"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "5138e40465c0f1a5b189a79aa041d5249dce7e6f"
+      },
+      {
+        "id": "en-subprocessors",
+        "fetch": "https://privacy.x.com/en/subprocessors",
+        "select": "main",
+        "remove": [
+          ".ct02__cell-title",
+          "footer",
+          "nav[aria-label=\"Breadcrumb\"]"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "c4290316705371c0c65f301902df05163f5f645d"
+      }
+    ]
+  }
+}
