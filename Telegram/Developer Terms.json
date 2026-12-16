@@ -1,0 +1,81 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:27:19.488Z",
+    "serviceName": "Telegram",
+    "sourceDocuments": [
+      {
+        "id": "api-terms",
+        "fetch": "https://core.telegram.org/api/terms",
+        "select": "#dev_page_content_wrap",
+        "remove": [
+          ".dev_page_bread_crumbs",
+          ".dev_side_nav_wrap",
+          ".anchor"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "64cd41c865a3f1be9543a33f049d4ceb9eb089f4"
+      },
+      {
+        "id": "tos-bot-developers",
+        "fetch": "https://telegram.org/tos/bot-developers",
+        "select": "#dev_page_content_wrap",
+        "remove": [
+          ".dev_page_bread_crumbs",
+          ".dev_side_nav_wrap",
+          ".anchor"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "d6ac53cd4b5b4cef9468260dca5ad325ec4ed8d7"
+      },
+      {
+        "id": "tos-gateway",
+        "fetch": "https://telegram.org/tos/gateway",
+        "select": "#dev_page_content_wrap",
+        "remove": [
+          ".dev_page_bread_crumbs",
+          ".dev_side_nav_wrap",
+          ".anchor"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "fe68ff14f25651261ebe0682dc29ef697bbf8c8a"
+      },
+      {
+        "id": "tos-content-licensing",
+        "fetch": "https://telegram.org/tos/content-licensing",
+        "select": "#dev_page_content_wrap",
+        "remove": [
+          ".dev_page_bread_crumbs",
+          ".dev_side_nav_wrap",
+          ".anchor"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "d4e0c5231474ce6811a979be948906203f18e6c6"
+      },
+      {
+        "id": "bots-blockchain-guidelines",
+        "fetch": "https://core.telegram.org/bots/blockchain-guidelines",
+        "select": "#dev_page_content_wrap",
+        "remove": [
+          ".dev_page_bread_crumbs",
+          ".dev_side_nav_wrap",
+          ".anchor"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "f1d3173e1891de79942468efd5f35c09675f0636"
+      },
+      {
+        "id": "mtproto-security_guidelines",
+        "fetch": "https://core.telegram.org/mtproto/security_guidelines",
+        "select": "#dev_page_content_wrap",
+        "remove": [
+          ".dev_page_bread_crumbs",
+          ".dev_side_nav_wrap",
+          ".anchor"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "e27fdca761edc68c30963a94c79de97f466cbc49"
+      }
+    ]
+  }
+}
