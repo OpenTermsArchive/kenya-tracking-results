@@ -1,0 +1,31 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:25:32.200Z",
+    "serviceName": "LinkedIn",
+    "sourceDocuments": [
+      {
+        "id": "legal-cookie-policy",
+        "fetch": "https://www.linkedin.com/legal/cookie-policy",
+        "select": "main",
+        "remove": ".banner__image-container",
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "364575b10188030b201cc39c37acca337bebb673"
+      },
+      {
+        "id": "legal-l-cookie-table",
+        "fetch": "https://www.linkedin.com/legal/l/cookie-table",
+        "select": "main",
+        "remove": ".banner__image-container",
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "d499ea0c61f01ae01fe4e47d443b411176342d42"
+      }
+    ]
+  }
+}
