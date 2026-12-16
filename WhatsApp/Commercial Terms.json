@@ -1,0 +1,130 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:29:31.389Z",
+    "serviceName": "WhatsApp",
+    "sourceDocuments": [
+      {
+        "id": "legal-WhatsApp-Terms-for-WhatsApp-Business-App",
+        "fetch": "https://www.whatsapp.com/legal/WhatsApp-Terms-for-WhatsApp-Business-App?locale=en_GB",
+        "select": "#content-wrapper",
+        "filter": [
+          {
+            "removeQueryParams": [
+              "h"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "dc8fe42e26a93d375b8730c418dc901124cdd9d8"
+      },
+      {
+        "id": "legal-WhatsApp-Terms-for-WhatsApp-Business-Platform",
+        "fetch": "https://www.whatsapp.com/legal/WhatsApp-Terms-for-WhatsApp-Business-Platform?locale=en_GB",
+        "select": "#content-wrapper",
+        "filter": [
+          {
+            "removeQueryParams": [
+              "h"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "876bde1992031b1ffb8f0604b294239b293690ae"
+      },
+      {
+        "id": "policy",
+        "fetch": "https://whatsappbusiness.com/policy/",
+        "select": "main",
+        "remove": ".wp-block-wab-table-of-contents__toggle",
+        "filter": [
+          {
+            "removeQueryParams": [
+              "h"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "2f85246d493864f224e1f10dc65a5a1fdfeb4c25"
+      },
+      {
+        "id": "legal-channels-business-terms",
+        "fetch": "https://www.whatsapp.com/legal/channels-business-terms?locale=en_GB",
+        "select": "#content-wrapper",
+        "filter": [
+          {
+            "removeQueryParams": [
+              "h"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "7b296b6e1121e2aece0ef44736f1cd063e4e1d86"
+      },
+      {
+        "id": "legal-Meta-Terms-for-WhatsApp-Business-Platform",
+        "fetch": "https://www.facebook.com/legal/Meta-Terms-for-WhatsApp-Business-Platform?locale=en_GB",
+        "select": [
+          {
+            "startBefore": "[role=\"main\"]",
+            "endBefore": "[role=\"separator\"]"
+          }
+        ],
+        "filter": [
+          {
+            "removeQueryParams": [
+              "h"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "1bf7a4716c7a8ace9d151d209ed9760f4ef0b24a"
+      },
+      {
+        "id": "legal-WhatsApp-Business-Platform-Cloud-API",
+        "fetch": "https://www.facebook.com/legal/WhatsApp-Business-Platform-Cloud-API?locale=en_GB",
+        "select": [
+          {
+            "startBefore": "[role=\"main\"]",
+            "endBefore": "[role=\"separator\"]"
+          }
+        ],
+        "filter": [
+          {
+            "removeQueryParams": [
+              "h"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "559275e63cd23f2767bd8ae8b5641c9a60f995af"
+      },
+      {
+        "id": "legal-marketing-messages-API-for-WhatsApp",
+        "fetch": "https://www.facebook.com/legal/marketing-messages-API-for-WhatsApp?locale=en_GB",
+        "select": [
+          {
+            "startBefore": "[role=\"main\"]",
+            "endBefore": "[role=\"separator\"]"
+          }
+        ],
+        "filter": [
+          {
+            "removeQueryParams": [
+              "h"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "e2f0f78304d4a4234d170bb444b65ef94a15ab29"
+      }
+    ]
+  }
+}
