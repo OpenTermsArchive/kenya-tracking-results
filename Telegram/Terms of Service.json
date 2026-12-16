@@ -1,0 +1,81 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:27:13.048Z",
+    "serviceName": "Telegram",
+    "sourceDocuments": [
+      {
+        "id": "tos",
+        "fetch": "https://telegram.org/tos",
+        "select": "#dev_page_content_wrap",
+        "remove": [
+          ".dev_page_bread_crumbs",
+          ".dev_side_nav_wrap",
+          ".anchor"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "2a2b0e79efe3880360e31721be3916a237940c67"
+      },
+      {
+        "id": "tos-business",
+        "fetch": "https://telegram.org/tos/business",
+        "select": "#dev_page_content_wrap",
+        "remove": [
+          ".dev_page_bread_crumbs",
+          ".dev_side_nav_wrap",
+          ".anchor"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "70fd5a1886ddbc48ef5dcb4143a5ececf410714b"
+      },
+      {
+        "id": "tos-bots",
+        "fetch": "https://telegram.org/tos/bots",
+        "select": "#dev_page_content_wrap",
+        "remove": [
+          ".dev_page_bread_crumbs",
+          ".dev_side_nav_wrap",
+          ".anchor"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "5e542b34aa4cf47293d3f54d917459d2da2b608e"
+      },
+      {
+        "id": "tos-mini-apps",
+        "fetch": "https://telegram.org/tos/mini-apps",
+        "select": "#dev_page_content_wrap",
+        "remove": [
+          ".dev_page_bread_crumbs",
+          ".dev_side_nav_wrap",
+          ".anchor"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "6c73756ea87ba92b4c46e037e7098ef1c5cdb945"
+      },
+      {
+        "id": "tos-p2pl",
+        "fetch": "https://telegram.org/tos/p2pl",
+        "select": "#dev_page_content_wrap",
+        "remove": [
+          ".dev_page_bread_crumbs",
+          ".dev_side_nav_wrap",
+          ".anchor"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "91ed2a129a44e3e2a835ae3fcd95d8d6dd5185ba"
+      },
+      {
+        "id": "faq",
+        "fetch": "https://telegram.org/faq",
+        "select": "#dev_page_content_wrap",
+        "remove": [
+          ".dev_page_bread_crumbs",
+          ".dev_side_nav_wrap",
+          ".anchor"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "7d7033eb03d648807b72c9c06284dd8c96ea8cd0"
+      }
+    ]
+  }
+}
