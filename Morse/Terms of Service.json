@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:26:35.641Z",
+    "serviceName": "Morse",
+    "sourceDocuments": [
+      {
+        "id": "legal-terms-of-service",
+        "fetch": "https://morsemoney.com/legal/terms-of-service",
+        "select": [
+          "main"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "ea0b5f87746115f49f0891a89e92b2c3a86e62f7"
+      }
+    ]
+  }
+}
