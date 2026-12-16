@@ -1,0 +1,157 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:03:11.907Z",
+    "serviceName": "Instagram",
+    "sourceDocuments": [
+      {
+        "id": "581066165581870",
+        "fetch": "https://help.instagram.com/581066165581870?locale=en_GB",
+        "select": [
+          "#help-center-faq-page-container"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"], img",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])",
+          "#help-center-faq-page-container > div > div:has(h1) div:has(h1) ~ div:has([role=\"button\"]:not([aria-label]))"
+        ],
+        "filter": [
+          "expandHelpCenterExpandables",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "9361f10b1e950b7db7682fc1d280d211844ba6e3"
+      },
+      {
+        "id": "legal-ai-terms",
+        "fetch": "https://www.facebook.com/legal/ai-terms?locale=en_GB",
+        "select": [
+          {
+            "startBefore": "[role=\"main\"]",
+            "endBefore": "[role=\"separator\"]"
+          }
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "fieldset",
+          "[id=\"Related Articles\" i]",
+          "[aria-label=\"Copy link\"]",
+          "[aria-hidden=\"true\"]",
+          "[data-type=\"hscroll-child\"]",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])"
+        ],
+        "filter": [
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "c7410ad73dce7be0c24070ca921f7798be427bd6"
+      },
+      {
+        "id": "294919817276863",
+        "fetch": "https://help.instagram.com/294919817276863?locale=en_GB",
+        "select": [
+          "#help-center-faq-page-container"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"], img",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])",
+          "#help-center-faq-page-container > div > div:has(h1) div:has(h1) ~ div:has([role=\"button\"]:not([aria-label]))"
+        ],
+        "filter": [
+          "expandHelpCenterExpandables",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "452ca4cee3709cb617d043d583e6e65153d52180"
+      },
+      {
+        "id": "366075557613433",
+        "fetch": "https://help.instagram.com/366075557613433?locale=en_GB",
+        "select": [
+          "#help-center-faq-page-container"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"], img",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])",
+          "#help-center-faq-page-container > div > div:has(h1) div:has(h1) ~ div:has([role=\"button\"]:not([aria-label]))"
+        ],
+        "filter": [
+          "expandHelpCenterExpandables",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "90b4ebd7bf90ed2561b1a4d2d16041e5074c4ddd"
+      },
+      {
+        "id": "139886812848894",
+        "fetch": "https://help.instagram.com/139886812848894?locale=en_GB",
+        "select": [
+          "#help-center-faq-page-container"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"], img",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])",
+          "#help-center-faq-page-container > div > div:has(h1) div:has(h1) ~ div:has([role=\"button\"]:not([aria-label]))"
+        ],
+        "filter": [
+          "expandHelpCenterExpandables",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "e4911576e75fbc76d5f89620a0279eca7ccb8286"
+      }
+    ]
+  }
+}
