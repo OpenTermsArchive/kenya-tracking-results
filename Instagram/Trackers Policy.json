@@ -1,0 +1,29 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:23:56.908Z",
+    "serviceName": "Instagram",
+    "sourceDocuments": [
+      {
+        "id": "privacy-policies-cookies-printable",
+        "fetch": "https://mbasic.facebook.com/privacy/policies/cookies/printable/?locale=en_GB",
+        "select": [
+          "#root"
+        ],
+        "remove": [
+          "img"
+        ],
+        "filter": [
+          {
+            "removeQueryParams": [
+              "h",
+              "locale2"
+            ]
+          }
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "60989561ceee2f0336a4f5ba114a5f2195ff4118"
+      }
+    ]
+  }
+}
