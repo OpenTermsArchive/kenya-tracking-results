@@ -1,0 +1,129 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:25:59.779Z",
+    "serviceName": "LinkedIn",
+    "sourceDocuments": [
+      {
+        "id": "legal-ads-policy",
+        "fetch": "https://www.linkedin.com/legal/ads-policy",
+        "select": "main",
+        "remove": [
+          ".banner__image-container",
+          ".article-details-content__aside",
+          "[data-test-selector=\"relativeTime-container\"]"
+        ],
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "f725436b1d4862425bcc9a62627128df633bc758"
+      },
+      {
+        "id": "help-lms-answer-a1592695",
+        "fetch": "https://www.linkedin.com/help/lms/answer/a1592695/",
+        "select": "main",
+        "remove": [
+          ".banner__image-container",
+          ".article-details-content__aside",
+          "[data-test-selector=\"relativeTime-container\"]"
+        ],
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "6665c666137dbc1b3a51532b8bcd32e1dc6f5685"
+      },
+      {
+        "id": "help-lms-answer-a8013156",
+        "fetch": "https://www.linkedin.com/help/lms/answer/a8013156/",
+        "select": "main",
+        "remove": [
+          ".banner__image-container",
+          ".article-details-content__aside",
+          "[data-test-selector=\"relativeTime-container\"]"
+        ],
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "2f79e9fd4c093db61551270d3bd78e8a1399f249"
+      },
+      {
+        "id": "help-lms-answer-a7125167",
+        "fetch": "https://www.linkedin.com/help/lms/answer/a7125167/",
+        "select": "main",
+        "remove": [
+          ".banner__image-container",
+          ".article-details-content__aside",
+          "[data-test-selector=\"relativeTime-container\"]"
+        ],
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "4cfea472fa7c925cec07f9554d68b0c143e2b112"
+      },
+      {
+        "id": "help-lms-answer-a1320991",
+        "fetch": "https://www.linkedin.com/help/lms/answer/a1320991/",
+        "select": "main",
+        "remove": [
+          ".banner__image-container",
+          ".article-details-content__aside",
+          "[data-test-selector=\"relativeTime-container\"]"
+        ],
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "ce30846a36def1190dff668429f971839d39c2a5"
+      },
+      {
+        "id": "help-lms-answer-a9357023",
+        "fetch": "https://www.linkedin.com/help/lms/answer/a9357023/",
+        "select": "main",
+        "remove": [
+          ".banner__image-container",
+          ".article-details-content__aside",
+          "[data-test-selector=\"relativeTime-container\"]"
+        ],
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "0fab3a756f655e14a2e27cd87ea2788424d30f2b"
+      },
+      {
+        "id": "help-lms-answer-a9401025",
+        "fetch": "https://www.linkedin.com/help/lms/answer/a9401025/",
+        "select": "main",
+        "remove": [
+          ".banner__image-container",
+          ".article-details-content__aside",
+          "[data-test-selector=\"relativeTime-container\"]"
+        ],
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "db81e620c60f7495e6892198cba1281bfe48582c"
+      },
+      {
+        "id": "help-lms-answer-a7171708",
+        "fetch": "https://www.linkedin.com/help/lms/answer/a7171708/",
+        "select": "main",
+        "remove": [
+          ".banner__image-container",
+          ".article-details-content__aside",
+          "[data-test-selector=\"relativeTime-container\"]"
+        ],
+        "filter": [
+          "moveBoldOutsideLinks"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "3ea21d2ae612e9108786ceb74a7cedd5ff2f6ca4"
+      }
+    ]
+  }
+}
