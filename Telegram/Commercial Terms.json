@@ -1,0 +1,21 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:27:21.998Z",
+    "serviceName": "Telegram",
+    "sourceDocuments": [
+      {
+        "id": "tos",
+        "fetch": "https://ads.telegram.org/tos",
+        "select": "#dev_page_content_wrap",
+        "remove": [
+          ".dev_page_bread_crumbs",
+          ".dev_side_nav_wrap",
+          ".anchor"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "45efb41c15d05240c56073fab78ac8528105cff4"
+      }
+    ]
+  }
+}
