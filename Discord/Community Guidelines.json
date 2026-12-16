@@ -1,0 +1,471 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T22:32:10.682Z",
+    "serviceName": "Discord",
+    "sourceDocuments": [
+      {
+        "id": "guidelines",
+        "fetch": "https://discord.com/guidelines",
+        "select": [
+          ".section-rich"
+        ],
+        "remove": [
+          ".archived-link",
+          ".link-terms"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "3fb7c907057a790c6fa1d5705f14b5502aab5ca9"
+      },
+      {
+        "id": "safety-360044103651-reporting-abusive-behavior-to-discord",
+        "fetch": "https://discord.com/safety/360044103651-reporting-abusive-behavior-to-discord",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "965cbdd1801343324be35ef9970716d9a623e15f"
+      },
+      {
+        "id": "safety-our-approach-to-content-moderation",
+        "fetch": "https://discord.com/safety/our-approach-to-content-moderation",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "3624f10cea6a17f162c9cc9b626a7bc948abacb5"
+      },
+      {
+        "id": "safety-360044159011-what-actions-we-take",
+        "fetch": "https://discord.com/safety/360044159011-what-actions-we-take",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "acc5d03a5a6516d40a21e78d8ceab88ff93a3f10"
+      },
+      {
+        "id": "safety-360043712172-how-you-can-appeal-our-actions",
+        "fetch": "https://discord.com/safety/360043712172-how-you-can-appeal-our-actions",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "b1699a8d45c6b2ad2fe67867022b33616f72c260"
+      },
+      {
+        "id": "safety-teen-rights-in-discord-enforcement-policies",
+        "fetch": "https://discord.com/safety/teen-rights-in-discord-enforcement-policies",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "dfbdac1ff8428f2036f22fdc201b783810154a5c"
+      },
+      {
+        "id": "safety-remediation-safe-platform",
+        "fetch": "https://discord.com/safety/remediation-safe-platform",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "6d7b70ffa3964f84287ddd16c3037260c964d2aa"
+      },
+      {
+        "id": "hc-en-us-articles-18210965981847-Discord-Warning-System",
+        "fetch": "https://support.discord.com/hc/en-us/articles/18210965981847-Discord-Warning-System",
+        "select": [
+          ".article-body"
+        ],
+        "remove": [],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "d2ab06aec60e9dc809866d7b9f9c9bbfa14a9b65"
+      },
+      {
+        "id": "hc-en-us-articles-6461420677527-Limited-Access-FAQ",
+        "fetch": "https://support.discord.com/hc/en-us/articles/6461420677527-Limited-Access-FAQ",
+        "select": [
+          ".article-body"
+        ],
+        "remove": [],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "2b0ec9ddbf091ff6308653111dce7e62a4b47b77"
+      },
+      {
+        "id": "safety-off-platform-behaviors-policy-explainer",
+        "fetch": "https://discord.com/safety/off-platform-behaviors-policy-explainer",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "a48dc45d13f266caf3b4683fff4a8a65e0fbc826"
+      },
+      {
+        "id": "safety-bullying-harassment-threats-policy-explainer",
+        "fetch": "https://discord.com/safety/bullying-harassment-threats-policy-explainer",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "81b183ebd0d9954a27e7d1f6675c84736a3ba897"
+      },
+      {
+        "id": "safety-doxxing-policy-explainer",
+        "fetch": "https://discord.com/safety/doxxing-policy-explainer",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "f63df8b748f60b70512ddca7b3992ec633af3f5d"
+      },
+      {
+        "id": "safety-hateful-conduct-policy-explainer",
+        "fetch": "https://discord.com/safety/hateful-conduct-policy-explainer",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "bdfb7015c9bbe81e3178658038cbcbc63563f332"
+      },
+      {
+        "id": "safety-violent-extremism-policy-explainer",
+        "fetch": "https://discord.com/safety/violent-extremism-policy-explainer",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "4335714911a542689d6607098f019c7cf6d92bd1"
+      },
+      {
+        "id": "safety-violence-graphic-content-policy-explainer",
+        "fetch": "https://discord.com/safety/violence-graphic-content-policy-explainer",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "2425e0341c6e3410df06a027fb22a23b91fb5aad"
+      },
+      {
+        "id": "safety-child-safety-policy-explainer",
+        "fetch": "https://discord.com/safety/child-safety-policy-explainer",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "4b572ca6e027d8ccfee9401dba793e1a31dd4f2e"
+      },
+      {
+        "id": "safety-sexual-content-policy-explainer",
+        "fetch": "https://discord.com/safety/sexual-content-policy-explainer",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "0b1c7a27d684a3e9d7dc56cde23ad1a3c4fb3906"
+      },
+      {
+        "id": "safety-non-consensual-intimate-media-policy-explainer",
+        "fetch": "https://discord.com/safety/non-consensual-intimate-media-policy-explainer",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "77c7c10bdbcc9141614bb369414b9c69df90c279"
+      },
+      {
+        "id": "safety-suicide-self-harm-policy-explainer",
+        "fetch": "https://discord.com/safety/suicide-self-harm-policy-explainer",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "1692653b195eabc6fa54fa1ce4a38413456bc3b6"
+      },
+      {
+        "id": "safety-platform-manipulation-policy-explainer",
+        "fetch": "https://discord.com/safety/platform-manipulation-policy-explainer",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "00320027a8c209acd97911e09996caf4b83dc2e9"
+      },
+      {
+        "id": "safety-misinformation-policy-explainer",
+        "fetch": "https://discord.com/safety/misinformation-policy-explainer",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "aafb52c04a56eab4bed6e55bc44746733f058483"
+      },
+      {
+        "id": "safety-identity-authenticity-policy-explainer",
+        "fetch": "https://discord.com/safety/identity-authenticity-policy-explainer",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "f4db4c32f0750be5dfec087b2ead196c1a914427"
+      },
+      {
+        "id": "safety-deceptive-practices-policy-explainer",
+        "fetch": "https://discord.com/safety/deceptive-practices-policy-explainer",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "18fa6892c4f3eb195d7e020cef7a5990ad607adc"
+      },
+      {
+        "id": "safety-discord-support-abuse-policy-explainer",
+        "fetch": "https://discord.com/safety/discord-support-abuse-policy-explainer",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "d35cae18e296fb8ee617e01557d7f4b40be5ba37"
+      },
+      {
+        "id": "safety-copyright-trademark-policy-explainer",
+        "fetch": "https://discord.com/safety/copyright-trademark-policy-explainer",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "9cd4caf33021794c33e35f243266965b77da4a30"
+      },
+      {
+        "id": "safety-dangerous-regulated-goods-policy-explainer",
+        "fetch": "https://discord.com/safety/dangerous-regulated-goods-policy-explainer",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "dc1fb9d9c71b0e5dc7ef4f1c778b1991a514c81a"
+      },
+      {
+        "id": "safety-gambling-policy-explainer",
+        "fetch": "https://discord.com/safety/gambling-policy-explainer",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "84b63e9be33ec3be66a57216c821b11d29628461"
+      },
+      {
+        "id": "safety-human-trafficking-policy-explainer",
+        "fetch": "https://discord.com/safety/human-trafficking-policy-explainer",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "90186468961e235f0094be67d3d1ad600fe3fa1f"
+      },
+      {
+        "id": "safety-sexual-solicitation-policy-explainer",
+        "fetch": "https://discord.com/safety/sexual-solicitation-policy-explainer",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "841ffead6e9bdc1f62d305802f6acef41172f187"
+      },
+      {
+        "id": "hc-en-us-articles-360024871991-Discord-Partnership-Code-of-Conduct",
+        "fetch": "https://support.discord.com/hc/en-us/articles/360024871991-Discord-Partnership-Code-of-Conduct",
+        "select": [
+          ".article-body"
+        ],
+        "remove": [],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "bf91934cd2cf27e9fbc374056e55bd7b8351ceff"
+      }
+    ]
+  }
+}
