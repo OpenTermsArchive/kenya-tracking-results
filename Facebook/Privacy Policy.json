@@ -1,0 +1,118 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T10:33:48.458Z",
+    "serviceName": "Facebook",
+    "sourceDocuments": [
+      {
+        "id": "privacy-policy-printable",
+        "fetch": "https://mbasic.facebook.com/privacy/policy/printable/?locale=en_GB",
+        "select": [
+          "#root"
+        ],
+        "remove": [
+          "img",
+          "[href=\"#\"]",
+          "a[href*=\"/video_redirect/\"]",
+          "[href^=\"#annotation-\"]"
+        ],
+        "filter": [
+          {
+            "removeQueryParams": [
+              "_nc_gid",
+              "oh",
+              "h",
+              "oe",
+              "locale2"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "8165b9c0eef6dc1c9b6c6ea6ade553f39001c84f"
+      },
+      {
+        "id": "privacy-genai",
+        "fetch": "https://mbasic.facebook.com/privacy/genai?locale=en_GB",
+        "select": [
+          "[role=\"main\"]"
+        ],
+        "remove": [
+          "img",
+          "[href=\"#\"]",
+          "#genai_more_resources"
+        ],
+        "filter": [
+          {
+            "removeQueryParams": [
+              "_nc_gid",
+              "oh",
+              "h",
+              "oe",
+              "locale2"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "d4de1c3d67ec97fa9ec8c9a6bdb30ea33978dee4"
+      },
+      {
+        "id": "policies-other-policies-meta-ai-verification-terms",
+        "fetch": "https://transparency.meta.com/policies/other-policies/meta-ai-verification-terms?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "be60c8480d8c50473ff8495b0ea367ef38a54ad9"
+      },
+      {
+        "id": "legal-meta-AI-disclosures",
+        "fetch": "https://www.facebook.com/legal/meta-AI-disclosures?locale=en_GB",
+        "select": [
+          {
+            "startBefore": "[role=\"main\"]",
+            "endBefore": "[role=\"separator\"]"
+          }
+        ],
+        "filter": [
+          {
+            "removeQueryParams": [
+              "_nc_gid",
+              "oh",
+              "h",
+              "oe",
+              "locale2"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "999efe7dae1dbd0b868aad5d41a04e1829f295d1"
+      }
+    ]
+  }
+}
