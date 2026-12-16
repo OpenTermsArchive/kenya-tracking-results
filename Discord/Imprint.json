@@ -1,0 +1,21 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T22:31:30.193Z",
+    "serviceName": "Discord",
+    "sourceDocuments": [
+      {
+        "id": "company-information",
+        "fetch": "https://discord.com/company-information",
+        "select": [
+          ".rich-text-block"
+        ],
+        "filter": [
+          "removeBlankParagraphs"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "5a6e2d57a0398e8a4f441f82af7baa83cf6803ac"
+      }
+    ]
+  }
+}
