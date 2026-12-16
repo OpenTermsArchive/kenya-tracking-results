@@ -1,0 +1,21 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:27:14.935Z",
+    "serviceName": "Telegram",
+    "sourceDocuments": [
+      {
+        "id": "tos-content-creator-rewards",
+        "fetch": "https://telegram.org/tos/content-creator-rewards",
+        "select": "#dev_page_content_wrap",
+        "remove": [
+          ".dev_page_bread_crumbs",
+          ".dev_side_nav_wrap",
+          ".anchor"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "43b7b67e3ad9d200d6f1bc798f46a5d56f6d999b"
+      }
+    ]
+  }
+}
