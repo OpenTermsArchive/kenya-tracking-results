@@ -1,0 +1,16 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:30:40.722Z",
+    "serviceName": "X",
+    "sourceDocuments": [
+      {
+        "id": "ads-terms-international",
+        "fetch": "https://legal.x.com/ads-terms/international.html",
+        "select": "#main-content",
+        "mimeType": "text/html",
+        "snapshotId": "d5640ca3002c05e191fc56a2120bbc435acbbbcc"
+      }
+    ]
+  }
+}
