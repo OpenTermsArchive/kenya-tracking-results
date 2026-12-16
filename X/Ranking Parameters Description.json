@@ -1,0 +1,30 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:31:41.659Z",
+    "serviceName": "X",
+    "sourceDocuments": [
+      {
+        "id": "en-rules-and-policies-recommendations",
+        "fetch": "https://help.x.com/en/rules-and-policies/recommendations",
+        "select": [
+          "article header",
+          ".help-article-flow"
+        ],
+        "remove": "[aria-label=\"Breadcrumb\"]",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "6df05573c1c2ea90e6620c7fbaec8d1d61777080"
+      },
+      {
+        "id": "en-resources-recommender-systems",
+        "fetch": "https://help.x.com/en/resources/recommender-systems",
+        "select": "main",
+        "remove": ".ct02__cell-title",
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "afc726cf0438af116f43d632aed93120ebfff2d1"
+      }
+    ]
+  }
+}
