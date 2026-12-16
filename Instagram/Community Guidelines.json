@@ -1,0 +1,963 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:11:15.716Z",
+    "serviceName": "Instagram",
+    "sourceDocuments": [
+      {
+        "id": "policies-community-standards",
+        "fetch": "https://transparency.meta.com/policies/community-standards/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "77cabf0eea4d38a3888efc4298e38e444fbaf4d5"
+      },
+      {
+        "id": "policies-community-standards-violence-incitement",
+        "fetch": "https://transparency.meta.com/policies/community-standards/violence-incitement/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "46957905879854012e978a04aa9d52eec1ad1364"
+      },
+      {
+        "id": "policies-community-standards-dangerous-individuals-organizations",
+        "fetch": "https://transparency.meta.com/policies/community-standards/dangerous-individuals-organizations/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "c6efce784a1ce609712a2d3e77c57533c0cfef5c"
+      },
+      {
+        "id": "policies-community-standards-coordinating-harm-publicizing-crime",
+        "fetch": "https://transparency.meta.com/policies/community-standards/coordinating-harm-publicizing-crime/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "91499f47f2964c1bca6d33a2ab3b7b0491eeab08"
+      },
+      {
+        "id": "policies-community-standards-regulated-goods",
+        "fetch": "https://transparency.meta.com/policies/community-standards/regulated-goods/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "566b8bb867f43566f51307020b6ad3105517fc69"
+      },
+      {
+        "id": "policies-community-standards-prohibited-commercial-practices",
+        "fetch": "https://transparency.meta.com/policies/community-standards/prohibited-commercial-practices/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "822f5bc85031b47ec443a3bd97f747a84b02c39d"
+      },
+      {
+        "id": "policies-community-standards-suicide-self-injury",
+        "fetch": "https://transparency.meta.com/policies/community-standards/suicide-self-injury/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "c6ecc25fd3679713ebaeccd02aa54a69ea302c89"
+      },
+      {
+        "id": "policies-community-standards-child-sexual-exploitation-abuse-nudity",
+        "fetch": "https://transparency.meta.com/policies/community-standards/child-sexual-exploitation-abuse-nudity/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "bc3818b76d4947c4bd5abb3161c41f302876d431"
+      },
+      {
+        "id": "policies-community-standards-sexual-exploitation-adults",
+        "fetch": "https://transparency.meta.com/policies/community-standards/sexual-exploitation-adults/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "504e34111a5377c37f7b581ae688295b9790a1d3"
+      },
+      {
+        "id": "policies-community-standards-bullying-harassment",
+        "fetch": "https://transparency.meta.com/policies/community-standards/bullying-harassment/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "4f7de12a3bb466cc128a52945585097cac57f038"
+      },
+      {
+        "id": "policies-community-standards-human-exploitation",
+        "fetch": "https://transparency.meta.com/policies/community-standards/human-exploitation/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "2b3daea0f7f4d806ab99c1b33225645c89557f22"
+      },
+      {
+        "id": "policies-community-standards-privacy-violations-image-privacy-rights",
+        "fetch": "https://transparency.meta.com/policies/community-standards/privacy-violations-image-privacy-rights/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "a73e16f8a0f1b2b1bbd70a2fba3af029d47bc009"
+      },
+      {
+        "id": "policies-community-standards-hate-speech",
+        "fetch": "https://transparency.meta.com/policies/community-standards/hate-speech/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "8c61b7f0a3f3e4416d1efc4c0c7481691d434a0b"
+      },
+      {
+        "id": "policies-community-standards-violent-graphic-content",
+        "fetch": "https://transparency.meta.com/policies/community-standards/violent-graphic-content/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "03645de1ff3a727988f0f2f6174da928c47df668"
+      },
+      {
+        "id": "policies-community-standards-adult-nudity-sexual-activity",
+        "fetch": "https://transparency.meta.com/policies/community-standards/adult-nudity-sexual-activity/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "0f07ebd9c6654e64b1276ed2431aee1eb25bd5c6"
+      },
+      {
+        "id": "policies-community-standards-sexual-solicitation",
+        "fetch": "https://transparency.meta.com/policies/community-standards/sexual-solicitation/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "a174b8007747b56897421d6fdd4cbb02e868ece1"
+      },
+      {
+        "id": "policies-community-standards-account-integrity",
+        "fetch": "https://transparency.meta.com/policies/community-standards/account-integrity/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "85639ebd5fe3e9b83597a675f65c3cdabc262c55"
+      },
+      {
+        "id": "policies-community-standards-authentic-identity-representation",
+        "fetch": "https://transparency.meta.com/policies/community-standards/authentic-identity-representation/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "11e5aa7cf48231fdc338d67e87f61a5631e4fe9c"
+      },
+      {
+        "id": "policies-community-standards-spam",
+        "fetch": "https://transparency.meta.com/policies/community-standards/spam/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "113108dbb3ececb13ac4754a875486711b44f94d"
+      },
+      {
+        "id": "policies-community-standards-cybersecurity",
+        "fetch": "https://transparency.meta.com/policies/community-standards/cybersecurity/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "588723f4efd26b22cd684d97f106039b49fba30b"
+      },
+      {
+        "id": "policies-community-standards-inauthentic-behavior",
+        "fetch": "https://transparency.meta.com/policies/community-standards/inauthentic-behavior/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "2ed152f50be2bbe7378c717420f13c0430573aa4"
+      },
+      {
+        "id": "policies-community-standards-misinformation",
+        "fetch": "https://transparency.meta.com/policies/community-standards/misinformation/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "e6aa448b5e1ad84d628845338cab6af564d67cb7"
+      },
+      {
+        "id": "policies-community-standards-memorialization",
+        "fetch": "https://transparency.meta.com/policies/community-standards/memorialization/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "b2f12fe42170a6d2f98b2a6d6355c57b795c0c06"
+      },
+      {
+        "id": "policies-community-standards-intellectual-property",
+        "fetch": "https://transparency.meta.com/policies/community-standards/intellectual-property/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "da75ca94a61f8b50ba0b22260020cdd78272e315"
+      },
+      {
+        "id": "policies-community-standards-meta-intellectual-property",
+        "fetch": "https://transparency.meta.com/policies/community-standards/meta-intellectual-property/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "6eb311e78262273a1f634af7b98514640b147abe"
+      },
+      {
+        "id": "policies-community-standards-additional-protection-minors",
+        "fetch": "https://transparency.meta.com/policies/community-standards/additional-protection-minors/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "472490f4ad46f9e482030d3f14513d1a28bc7694"
+      },
+      {
+        "id": "policies-community-standards-locally-illegal-products-services",
+        "fetch": "https://transparency.meta.com/policies/community-standards/locally-illegal-products-services/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "a6a7a67cb4b65f311f5ada14b8eb3124c8e9d43f"
+      },
+      {
+        "id": "policies-community-standards-user-requests",
+        "fetch": "https://transparency.meta.com/policies/community-standards/user-requests/?locale=en_GB",
+        "select": [
+          "main"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[href=\"#user-experiences\"]",
+          "[href=\"#data\"]",
+          "[href=\"#policy-details\"]",
+          "[role=\"tablist\"]",
+          "[aria-label=\"Video player\"]",
+          "img[alt=\"\"]",
+          "#user-experiences ~ *"
+        ],
+        "filter": [
+          "removeChangeLogLabel",
+          "addTrailingSlashToInternalLinks",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "8fac133de889f336b383982e6277b4298355bed7"
+      },
+      {
+        "id": "366993040048856",
+        "fetch": "https://help.instagram.com/366993040048856?locale=en_GB",
+        "select": [
+          "#help-center-faq-page-container"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"], img",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])",
+          "#help-center-faq-page-container > div > div:has(h1) div:has(h1) ~ div:has([role=\"button\"]:not([aria-label]))"
+        ],
+        "filter": [
+          "expandHelpCenterExpandables",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "88dd36edf41b3330eaa987b8906d65d972478229"
+      },
+      {
+        "id": "517920941588885",
+        "fetch": "https://help.instagram.com/517920941588885?locale=en_GB",
+        "select": [
+          "#help-center-faq-page-container"
+        ],
+        "remove": [
+          "[role=\"navigation\"]",
+          "[aria-label=\"Copy link\"]",
+          "fieldset, [role=\"tablist\"], [data-type=\"hscroll-child\"], img",
+          "#help-center-faq-page-container > div > div:has([id=\"Related Articles\" i])",
+          "#help-center-faq-page-container > div > :last-child:has([role=\"button\"][aria-label*=\"Meta AI\"])",
+          "#help-center-faq-page-container > div > div:has(h1) div:has(h1) ~ div:has([role=\"button\"]:not([aria-label]))"
+        ],
+        "filter": [
+          "expandHelpCenterExpandables",
+          {
+            "removeQueryParams": [
+              "h",
+              "_nc_gid",
+              "oh",
+              "oe"
+            ]
+          }
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "7b98e964677826cc3296a8764839d3ddc0028fab"
+      }
+    ]
+  }
+}
