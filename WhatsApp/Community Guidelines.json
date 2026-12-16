@@ -1,0 +1,16 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:29:33.429Z",
+    "serviceName": "WhatsApp",
+    "sourceDocuments": [
+      {
+        "id": "legal-channels-guidelines",
+        "fetch": "https://www.whatsapp.com/legal/channels-guidelines?locale=en_GB",
+        "select": "#content-wrapper",
+        "mimeType": "text/html",
+        "snapshotId": "b99d55c761acf0e0d0a4ae8e6911f174e8c4f748"
+      }
+    ]
+  }
+}
