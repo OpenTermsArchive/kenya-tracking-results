@@ -1,0 +1,25 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T22:33:06.430Z",
+    "serviceName": "Discord",
+    "sourceDocuments": [
+      {
+        "id": "safety-360044157931-working-with-law-enforcement",
+        "fetch": "https://discord.com/safety/360044157931-working-with-law-enforcement",
+        "select": [
+          ".ar-h1-wr",
+          ".article_author-wr",
+          ".article_content-wr"
+        ],
+        "remove": [
+          ".w-condition-invisible",
+          ".tags-black",
+          "img"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "564aee1309ee695bc7609be806016402b430e2d7"
+      }
+    ]
+  }
+}
