@@ -1,0 +1,19 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T22:34:01.505Z",
+    "serviceName": "Discord",
+    "sourceDocuments": [
+      {
+        "id": "hc-en-us-articles-19872987802263--Deceased-or-Incapacitated-Users",
+        "fetch": "https://support.discord.com/hc/en-us/articles/19872987802263--Deceased-or-Incapacitated-Users",
+        "select": [
+          ".article-body"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "4894cecf190254d7b3f6dd9c2232c8938d912907"
+      }
+    ]
+  }
+}
