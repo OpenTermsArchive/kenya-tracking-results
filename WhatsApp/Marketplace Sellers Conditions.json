@@ -1,0 +1,16 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T23:29:34.904Z",
+    "serviceName": "WhatsApp",
+    "sourceDocuments": [
+      {
+        "id": "legal-merchant-terms",
+        "fetch": "https://www.whatsapp.com/legal/merchant-terms?locale=en_GB",
+        "select": "#content-wrapper",
+        "mimeType": "text/html",
+        "snapshotId": "8a8550229c3dd675537e749a612a8d27adbede1b"
+      }
+    ]
+  }
+}
