@@ -1,0 +1,49 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T22:32:25.968Z",
+    "serviceName": "Discord",
+    "sourceDocuments": [
+      {
+        "id": "hc-en-us-articles-8562894815383-Discord-Developer-Terms-of-Service",
+        "fetch": "https://support-dev.discord.com/hc/en-us/articles/8562894815383-Discord-Developer-Terms-of-Service",
+        "select": [
+          ".article-body"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "af82f1bb15485c4229323d9cbc6eca8768a1ff25"
+      },
+      {
+        "id": "hc-en-us-articles-8563934450327-Discord-Developer-Policy",
+        "fetch": "https://support-dev.discord.com/hc/en-us/articles/8563934450327-Discord-Developer-Policy",
+        "select": [
+          ".article-body"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "de528d3f1589f0fbb318f6468a4151afcb77bdbf"
+      },
+      {
+        "id": "hc-en-us-articles-30225844245271-Discord-Social-SDK-Terms",
+        "fetch": "https://support-dev.discord.com/hc/en-us/articles/30225844245271-Discord-Social-SDK-Terms",
+        "select": [
+          ".article-body"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "660b605bd538d6e942351386e9b7719bcd860f87"
+      },
+      {
+        "id": "hc-en-us-articles-8852009977879-App-Directory-Inclusion-Guidelines",
+        "fetch": "https://support-dev.discord.com/hc/en-us/articles/8852009977879-App-Directory-Inclusion-Guidelines",
+        "select": [
+          ".article-body"
+        ],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "b34b23ef6eeee3cd55b50d126078f80706c1a287"
+      }
+    ]
+  }
+}
