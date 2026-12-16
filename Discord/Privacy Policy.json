@@ -1,0 +1,123 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-16T22:31:29.065Z",
+    "serviceName": "Discord",
+    "sourceDocuments": [
+      {
+        "id": "privacy",
+        "fetch": "https://discord.com/privacy",
+        "select": [
+          ".section-rich"
+        ],
+        "remove": [
+          ".archived-link",
+          ".link-terms"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "92dc4a3b07cfff59f483e476852efa5480c8327f"
+      },
+      {
+        "id": "terms-local-laws",
+        "fetch": "https://discord.com/terms/local-laws",
+        "select": [
+          ".section-rich"
+        ],
+        "remove": [
+          ".archived-link",
+          ".link-terms"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "4ddaadbaffcd973be9fe367a655679e67d5ae1ef"
+      },
+      {
+        "id": "hc-en-us-articles-5431812448791-How-long-Discord-keeps-your-information",
+        "fetch": "https://support.discord.com/hc/en-us/articles/5431812448791-How-long-Discord-keeps-your-information",
+        "select": [
+          ".article-body"
+        ],
+        "remove": [],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "d39f3e34809f461cbabcb58ce6f9bcce348ca90f"
+      },
+      {
+        "id": "hc-en-us-articles-21864805694999-Data-Used-to-Improve-Discord",
+        "fetch": "https://support.discord.com/hc/en-us/articles/21864805694999-Data-Used-to-Improve-Discord",
+        "select": [
+          ".article-body"
+        ],
+        "remove": [],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "17ff6b5575a3201c63e13f152f99d8adf667c201"
+      },
+      {
+        "id": "hc-en-us-articles-21865322754327-Data-Used-to-Personalize-Discord",
+        "fetch": "https://support.discord.com/hc/en-us/articles/21865322754327-Data-Used-to-Personalize-Discord",
+        "select": [
+          ".article-body"
+        ],
+        "remove": [],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "34e0e8abbb14934f502c94162c9c5cb4acdc161e"
+      },
+      {
+        "id": "hc-en-us-articles-22225542459415-Data-Used-for-Sponsored-Content-on-Discord",
+        "fetch": "https://support.discord.com/hc/en-us/articles/22225542459415-Data-Used-for-Sponsored-Content-on-Discord",
+        "select": [
+          ".article-body"
+        ],
+        "remove": [],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "9013613e71be5646887302607a5ec2e0f1e5f60d"
+      },
+      {
+        "id": "hc-en-us-articles-7933951485975-Visibility-of-Bot-Data-Access",
+        "fetch": "https://support.discord.com/hc/en-us/articles/7933951485975-Visibility-of-Bot-Data-Access",
+        "select": [
+          ".article-body"
+        ],
+        "remove": [],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "ed7d2b1b78d3a3104ab563848c3722052be7e030"
+      },
+      {
+        "id": "hc-en-us-articles-360004027692-Requesting-a-Copy-of-your-Data",
+        "fetch": "https://support.discord.com/hc/en-us/articles/360004027692-Requesting-a-Copy-of-your-Data",
+        "select": [
+          ".article-body"
+        ],
+        "remove": [],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "ec5664ad250c73403d2021e4686e6b1763f37c6c"
+      },
+      {
+        "id": "hc-en-us-articles-25968222946071-End-to-End-Encryption-for-Audio-and-Video",
+        "fetch": "https://support.discord.com/hc/en-us/articles/25968222946071-End-to-End-Encryption-for-Audio-and-Video",
+        "select": [
+          ".article-body"
+        ],
+        "remove": [],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "b310bb673aa53d8bacd7bb75eb1c626550f6cb51"
+      },
+      {
+        "id": "hc-en-us-articles-4410339409047-Related-Companies",
+        "fetch": "https://support.discord.com/hc/en-us/articles/4410339409047-Related-Companies",
+        "select": [
+          ".article-body"
+        ],
+        "remove": [],
+        "executeClientScripts": true,
+        "mimeType": "text/html",
+        "snapshotId": "317e2f64f379f1217e461974322fa48363b975c0"
+      }
+    ]
+  }
+}
