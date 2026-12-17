@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-16T23:01:54.031Z",
+    "date": "2026-12-17T11:37:04.935Z",
     "serviceName": "GlovoApp Kenya",
     "sourceDocuments": [
       {
@@ -10,9 +10,12 @@
         "select": [
           "main"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "980426f9623ea43a981d5a1a53e0359c598ae616"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://docs.glovoapp.com/en/ke/terms/'"
     ]
   }
 }
