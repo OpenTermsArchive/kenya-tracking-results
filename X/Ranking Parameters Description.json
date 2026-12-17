@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-16T23:31:41.659Z",
+    "date": "2026-12-17T11:37:15.743Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -14,7 +14,7 @@
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "6df05573c1c2ea90e6620c7fbaec8d1d61777080"
+        "snapshotId": "5304aac8589df0f460f8cd551a5c3769b40671e2"
       },
       {
         "id": "en-resources-recommender-systems",
@@ -23,8 +23,13 @@
         "remove": ".ct02__cell-title",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "afc726cf0438af116f43d632aed93120ebfff2d1"
+        "snapshotId": "4d1c35865859cb9775c0828b41b1369f8abd10e8"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://help.x.com/en/rules-and-policies/recommendations'"
+      ]
+    }
   }
 }
