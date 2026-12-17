@@ -1,21 +1,20 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-09T10:31:01.386Z",
+    "date": "2026-12-17T23:25:33.762Z",
     "serviceName": "Kilimall",
     "sourceDocuments": [
       {
-        "id": "help-center-detail-2467",
-        "fetch": "https://helpcenter.kilimall.com/help-center/detail/2467?cid=4&aid=96",
+        "id": "help-center-oh_3467",
+        "fetch": "https://www.kilimall.co.ke/help-center/oh_3467?c_id=1083",
         "select": [
-          ".help-detail-page"
+          "[class*=\"content_title\"]",
+          "[class*=\"content_html\"]"
         ],
+        "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "46d8968c290f28ef40b32c7ed46208c182277c7e"
+        "snapshotId": "323dc72792af9f1e97492044e1abda025d1bddf7"
       }
-    ],
-    "reasons": [
-      "[extraction] Extract failed: The provided selector \"[\".help-detail-page\"]\" has no match in the web page at 'https://helpcenter.kilimall.com/help-center/detail/2467?cid=4&aid=96'. This could be due to elements being removed before content selection if \"remove\" and \"select\" selectors match the same content."
     ]
   }
 }
