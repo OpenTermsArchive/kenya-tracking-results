@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-16T23:29:57.488Z",
+    "date": "2026-12-17T23:33:15.065Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -13,9 +13,12 @@
           "#cookie-table"
         ],
         "remove": "[aria-label=\"Breadcrumb\"]",
-        "mimeType": "text/html",
-        "snapshotId": "ecd61a5fc4f0dc4c03482b55b8a5302326df9ae4"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.x.com/en/rules-and-policies/x-cookies'"
     ]
   }
 }
