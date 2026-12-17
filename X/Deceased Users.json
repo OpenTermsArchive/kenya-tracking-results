@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-16T23:31:29.069Z",
+    "date": "2026-12-17T23:33:57.006Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -13,9 +13,12 @@
         ],
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "8eec34368bb266b438e53c0a96307c6f2fc0fa3f"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.x.com/en/rules-and-policies/contact-x-about-a-deceased-family-members-account'"
     ]
   }
 }
