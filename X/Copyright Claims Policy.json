@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-17T23:33:45.542Z",
+    "date": "2026-12-18T11:32:24.081Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -16,8 +16,8 @@
           "removeImages"
         ],
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "46a658c0bda0adea702e681d060426ed723cd35e"
       },
       {
         "id": "en-rules-and-policies-automated-claims-policy",
@@ -28,13 +28,9 @@
         ],
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "2632002d6bf88359014dee17dc7161a461ba0626"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.x.com/en/rules-and-policies/copyright-policy'",
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.x.com/en/rules-and-policies/automated-claims-policy'"
     ]
   }
 }
