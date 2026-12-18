@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-17T23:33:52.816Z",
+    "date": "2026-12-18T11:32:44.856Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -13,8 +13,8 @@
           "nav[aria-label=\"Breadcrumb\"]",
           "aside"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "48bd1e7193831cf78c18a83a4cf8c2adaf2fb6e5"
       },
       {
         "id": "en-subprocessors",
@@ -25,13 +25,9 @@
           "footer",
           "nav[aria-label=\"Breadcrumb\"]"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "fab841c4079d7ce8bb611c207f2b822faec01669"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://privacy.x.com/en/for-our-partners/global-dpa'",
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://privacy.x.com/en/subprocessors'"
     ]
   }
 }
