@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-17T23:33:40.241Z",
+    "date": "2026-12-18T11:32:15.020Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -14,12 +14,9 @@
           ".p05-chapter-navigation",
           ".p05__wrapper-mobile"
         ],
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "417119d15d4a7507b38d0776905b4a18de0cabde"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://legal.x.com/en/purchaser-terms.html'"
     ]
   }
 }
