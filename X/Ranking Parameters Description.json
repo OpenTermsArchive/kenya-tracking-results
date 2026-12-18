@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-17T23:34:02.587Z",
+    "date": "2026-12-18T11:32:59.218Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -13,8 +13,8 @@
         ],
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "5304aac8589df0f460f8cd551a5c3769b40671e2"
       },
       {
         "id": "en-resources-recommender-systems",
@@ -22,13 +22,9 @@
         "select": "main",
         "remove": ".ct02__cell-title",
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "9593da699b4b475ebc1ab92eb6420d67afa4c888"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.x.com/en/rules-and-policies/recommendations'",
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.x.com/en/resources/recommender-systems'"
     ]
   }
 }
