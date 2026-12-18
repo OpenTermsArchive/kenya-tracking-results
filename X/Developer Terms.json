@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-17T23:33:29.880Z",
+    "date": "2026-12-18T11:31:58.877Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -13,7 +13,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "20a9f8578370f0f5dc536c3b1a7b5acb5e5d3b07"
       },
       {
         "id": "developer-terms-policy",
@@ -24,7 +24,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "31bdbbd05785cfe3bf5ca06ea0c4063ae45c0398"
       },
       {
         "id": "developer-terms-restricted-use-cases",
@@ -35,7 +35,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "b150b994312a911852a2438cb0e9ffa25c092085"
       },
       {
         "id": "developer-terms-geo-guidelines",
@@ -46,7 +46,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "ca68a2f94570c15c0d1247701192b8852b32464d"
       },
       {
         "id": "developer-terms-ads-api-agreement",
@@ -57,7 +57,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "5c062b9c1e040c653c61068fcd47f1b8bec92101"
       },
       {
         "id": "developer-terms-display-requirements",
@@ -68,7 +68,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "b14e90a0046ecf3d2cb08f2c8a5a289518e3870f"
       },
       {
         "id": "developer-terms-reply-requirements",
@@ -79,7 +79,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "13aca131437cbce123f7897ea52fede58533fbcb"
       },
       {
         "id": "developer-terms-ppu-agreement",
@@ -90,7 +90,7 @@
           "img"
         ],
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "5555e341d3988d0d8817a92e14e3dbd612196fc0"
       },
       {
         "id": "en-rules-and-policies-x-api",
@@ -101,12 +101,9 @@
         ],
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "5e9f6cd263f820c70535cd8d3096ce0b5318ec6b"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.x.com/en/rules-and-policies/x-api'"
     ]
   }
 }
