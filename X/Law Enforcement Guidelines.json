@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-17T23:33:36.854Z",
+    "date": "2026-12-18T11:32:09.393Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -12,12 +12,9 @@
           ".help-article-flow"
         ],
         "remove": "[aria-label=\"Breadcrumb\"]",
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "3a74cf9e25ebd704488c59475ba17b4907a082f1"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.x.com/en/rules-and-policies/x-law-enforcement-support'"
     ]
   }
 }
