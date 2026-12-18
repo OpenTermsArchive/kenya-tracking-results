@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-18T11:32:49.225Z",
+    "date": "2026-12-18T23:35:33.317Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -14,8 +14,13 @@
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "c899ab715f467510d1572b8874216778d55efadb"
+        "snapshotId": "a7901ba75534d854850747ef86a5e5cb85d9146f"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://help.x.com/en/rules-and-policies/contact-x-about-a-deceased-family-members-account'"
+      ]
+    }
   }
 }
