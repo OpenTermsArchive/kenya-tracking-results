@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-17T23:33:24.858Z",
+    "date": "2026-12-18T11:31:44.655Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -11,7 +11,7 @@
         "remove": ".ct17-banner-container",
         "executeClientScripts": false,
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "a879d0ceda94e0881d7c4096e77c3f87dafa22d5"
       },
       {
         "id": "en-rules-and-policies-data-processing-legal-bases",
@@ -22,8 +22,8 @@
         ],
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "3ffedaba89e14a99a0cd2f3eb740f2d5e0e336ed"
       },
       {
         "id": "en-rules-and-policies-information-for-parents-and-minor-users",
@@ -34,8 +34,8 @@
         ],
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "398202a9b71c6f0af385bb786fb68d1e23361042"
       },
       {
         "id": "en-safety-and-security-data-through-partnerships",
@@ -46,14 +46,9 @@
         ],
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "ef5ec7b9147476b188268e23159a40ad3beb3685"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.x.com/en/rules-and-policies/data-processing-legal-bases'",
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.x.com/en/rules-and-policies/information-for-parents-and-minor-users'",
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.x.com/en/safety-and-security/data-through-partnerships'"
     ]
   }
 }
