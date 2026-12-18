@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-18T11:36:35.481Z",
+    "date": "2026-12-18T23:30:11.698Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -14,13 +14,8 @@
         ],
         "remove": "[aria-label=\"Breadcrumb\"]",
         "mimeType": "text/html",
-        "snapshotId": "57e3a86e3238c597cc4eb4d86f8c6a21b318359b"
+        "snapshotId": "f9260d122935f63ae8ee2f2b2ce991e17ae59bab"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://help.x.com/en/rules-and-policies/x-cookies'"
-      ]
-    }
+    ]
   }
 }
