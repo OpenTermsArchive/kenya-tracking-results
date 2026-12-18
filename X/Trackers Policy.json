@@ -1,7 +1,7 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-17T23:33:15.065Z",
+    "date": "2026-12-18T11:36:35.481Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -13,12 +13,14 @@
           "#cookie-table"
         ],
         "remove": "[aria-label=\"Breadcrumb\"]",
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "57e3a86e3238c597cc4eb4d86f8c6a21b318359b"
       }
     ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.x.com/en/rules-and-policies/x-cookies'"
-    ]
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://help.x.com/en/rules-and-policies/x-cookies'"
+      ]
+    }
   }
 }
