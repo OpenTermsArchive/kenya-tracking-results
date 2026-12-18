@@ -1,19 +1,16 @@
 {
-  "status": "failed",
+  "status": "ok",
   "event": {
-    "date": "2026-12-17T23:33:33.337Z",
+    "date": "2026-12-18T11:32:04.426Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
         "id": "ads-terms-international",
         "fetch": "https://legal.x.com/ads-terms/international.html",
         "select": "#main-content",
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "d5640ca3002c05e191fc56a2120bbc435acbbbcc"
       }
-    ],
-    "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://legal.x.com/ads-terms/international.html'"
     ]
   }
 }
