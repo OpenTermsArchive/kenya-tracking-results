@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-1f775275-28f3-4927-af1b-9ad7687934a7",
+  "runId": "ota-run-aca4242d-3bcf-48d6-8f01-16f412d6026f",
   "collectionId": "kenya",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-18T22:30:04.801Z",
-    "endDate": "2026-12-18T23:38:25.653Z",
+    "startDate": "2026-12-19T10:30:04.840Z",
+    "endDate": null,
     "engineVersion": "17.0.2",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "43f409a814c41eae5c93b8ea1dffd9467877437a",
@@ -14,11 +14,11 @@
     "terms": 106
   },
   "tracked": {
-    "ok": 104,
-    "failed": 2
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 106,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
@@ -26,5 +26,5 @@
     "recoveries": [],
     "reasonChanges": []
   },
-  "transientErrors": 2
+  "transientErrors": 0
 }
