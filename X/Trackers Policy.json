@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-19T11:39:01.344Z",
+    "date": "2026-12-19T23:31:42.325Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -16,11 +16,6 @@
         "mimeType": "text/html",
         "snapshotId": "d6c8f8ae3731fc9b2e11dc1a36e7eb3e9f2628e1"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://help.x.com/en/rules-and-policies/x-cookies'"
-      ]
-    }
+    ]
   }
 }
