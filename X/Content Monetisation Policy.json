@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-18T11:36:10.560Z",
+    "date": "2026-12-19T11:42:10.977Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -14,7 +14,7 @@
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9b01bf97b79b098369e6b64396543eb4b5783dd3"
+        "snapshotId": null
       },
       {
         "id": "en-rules-and-policies-content-monetization-policy",
@@ -25,9 +25,12 @@
         ],
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
-        "mimeType": "text/html",
-        "snapshotId": "30b2ffbcaa789c37cbdf172b0e6658f40b957041"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.x.com/en/rules-and-policies/content-monetization-policy'"
     ]
   }
 }
