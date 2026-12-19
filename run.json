@@ -4,9 +4,9 @@
   "schedule": "30 */12 * * *",
   "lastRun": {
     "startDate": "2026-12-19T22:30:06.132Z",
-    "endDate": null,
+    "endDate": "2026-12-19T23:40:37.683Z",
     "engineVersion": "17.0.2",
-    "status": "in_progress"
+    "status": "completed"
   },
   "declarations": {
     "commit": "43f409a814c41eae5c93b8ea1dffd9467877437a",
@@ -14,17 +14,27 @@
     "terms": 106
   },
   "tracked": {
-    "ok": 0,
-    "failed": 0
+    "ok": 103,
+    "failed": 3
   },
   "coverage": {
-    "processed": 0,
+    "processed": 106,
     "skipped": []
   },
   "transitions": {
     "newFailures": [],
-    "recoveries": [],
-    "reasonChanges": []
+    "recoveries": [
+      {
+        "serviceId": "X",
+        "termsType": "Content Monetisation Policy"
+      }
+    ],
+    "reasonChanges": [
+      {
+        "serviceId": "X",
+        "termsType": "Community Guidelines"
+      }
+    ]
   },
   "transientErrors": 0
 }
