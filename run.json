@@ -4,9 +4,9 @@
   "schedule": "30 */12 * * *",
   "lastRun": {
     "startDate": "2026-12-22T22:30:05.824Z",
-    "endDate": null,
+    "endDate": "2026-12-22T23:43:56.386Z",
     "engineVersion": "18.0.0",
-    "status": "in_progress"
+    "status": "completed"
   },
   "declarations": {
     "commit": "539d2b58aeca77cef37a7b3318d9e94c42611105",
@@ -14,15 +14,24 @@
     "terms": 106
   },
   "tracked": {
-    "ok": 0,
-    "failed": 0
+    "ok": 103,
+    "failed": 3
   },
   "coverage": {
-    "processed": 0,
+    "processed": 106,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [],
+    "newFailures": [
+      {
+        "serviceId": "GlovoApp Kenya",
+        "termsType": "Terms of Service"
+      },
+      {
+        "serviceId": "X",
+        "termsType": "Community Guidelines"
+      }
+    ],
     "recoveries": [],
     "reasonChanges": []
   },
