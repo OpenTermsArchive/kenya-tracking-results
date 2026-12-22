@@ -4,9 +4,9 @@
   "schedule": "30 */12 * * *",
   "lastRun": {
     "startDate": "2026-12-22T10:30:07.223Z",
-    "endDate": null,
+    "endDate": "2026-12-22T10:33:49.784Z",
     "engineVersion": "17.1.0",
-    "status": "in_progress"
+    "status": "crashed"
   },
   "declarations": {
     "commit": "d746945794546c6f2050f61e78fa1a88b45d16a9",
@@ -19,7 +19,538 @@
   },
   "coverage": {
     "processed": 0,
-    "skipped": []
+    "skipped": [
+      {
+        "serviceId": "#Payless",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "#Payless",
+        "termsType": "Privacy Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Betika",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Bima Rahisi",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Discord",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Discord",
+        "termsType": "Privacy Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Discord",
+        "termsType": "Imprint",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Discord",
+        "termsType": "Community Guidelines",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Discord",
+        "termsType": "Developer Terms",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Discord",
+        "termsType": "In-App Purchases Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Discord",
+        "termsType": "Content Monetisation Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Discord",
+        "termsType": "Trackers Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Discord",
+        "termsType": "Law Enforcement Guidelines",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Discord",
+        "termsType": "Copyright Claims Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Discord",
+        "termsType": "Brand Guidelines",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Discord",
+        "termsType": "Advertising Content Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Discord",
+        "termsType": "Commercial Terms",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Discord",
+        "termsType": "Data Processor Agreement",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Discord",
+        "termsType": "Accessibility Statement",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Discord",
+        "termsType": "Vulnerability Disclosure Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Discord",
+        "termsType": "Deceased Users",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "FXPesa",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Facebook",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Facebook",
+        "termsType": "Privacy Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Facebook",
+        "termsType": "Community Guidelines",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Facebook",
+        "termsType": "Live Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Facebook",
+        "termsType": "Human Rights Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Facebook",
+        "termsType": "Advertising Content Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Facebook",
+        "termsType": "Trackers Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Facebook",
+        "termsType": "Law Enforcement Guidelines",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Facebook",
+        "termsType": "Content Monetisation Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Facebook",
+        "termsType": "Commercial Terms",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Facebook",
+        "termsType": "Developer Terms",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Facebook",
+        "termsType": "Deceased Users",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Faiba Mobile",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "GlovoApp Kenya",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Gotv",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Instagram",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Instagram",
+        "termsType": "Privacy Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Instagram",
+        "termsType": "Community Guidelines",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Instagram",
+        "termsType": "Live Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Instagram",
+        "termsType": "Human Rights Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Instagram",
+        "termsType": "Content Monetisation Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Instagram",
+        "termsType": "Advertising Content Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Instagram",
+        "termsType": "Trackers Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Instagram",
+        "termsType": "Law Enforcement Guidelines",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Instagram",
+        "termsType": "Deceased Users",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Kenya Revenue Authority",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Kilimall",
+        "termsType": "Privacy Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "LinkedIn",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "LinkedIn",
+        "termsType": "Privacy Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "LinkedIn",
+        "termsType": "Trackers Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "LinkedIn",
+        "termsType": "Copyright Claims Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "LinkedIn",
+        "termsType": "Community Guidelines",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "LinkedIn",
+        "termsType": "Complaints Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "LinkedIn",
+        "termsType": "Live Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "LinkedIn",
+        "termsType": "Advertising Content Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "LinkedIn",
+        "termsType": "Commercial Terms",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "LinkedIn",
+        "termsType": "Data Controller Agreement",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "LinkedIn",
+        "termsType": "Data Processor Agreement",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "LinkedIn",
+        "termsType": "Business Mediation Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "LinkedIn",
+        "termsType": "Developer Terms",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "LinkedIn",
+        "termsType": "Law Enforcement Guidelines",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "LinkedIn",
+        "termsType": "Imprint",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "M-PESA",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Morse",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Open Terms Archive",
+        "termsType": "Privacy Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Open Terms Archive",
+        "termsType": "Imprint",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "SportPesa",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "T-kash",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "T-kash",
+        "termsType": "Privacy Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Telegram",
+        "termsType": "Privacy Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Telegram",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Telegram",
+        "termsType": "In-App Purchases Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Telegram",
+        "termsType": "Content Monetisation Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Telegram",
+        "termsType": "Affiliate Agreement",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Telegram",
+        "termsType": "Developer Terms",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Telegram",
+        "termsType": "Advertising Content Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Telegram",
+        "termsType": "Commercial Terms",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Telegram",
+        "termsType": "Vulnerability Disclosure Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Tuko News",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "Wasili Kenya Safaris",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "WhatsApp",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "WhatsApp",
+        "termsType": "Privacy Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "WhatsApp",
+        "termsType": "Business Privacy Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "WhatsApp",
+        "termsType": "Acceptable Use Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "WhatsApp",
+        "termsType": "Trackers Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "WhatsApp",
+        "termsType": "Data Processor Agreement",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "WhatsApp",
+        "termsType": "Copyright Claims Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "WhatsApp",
+        "termsType": "Commercial Terms",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "WhatsApp",
+        "termsType": "Community Guidelines",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "WhatsApp",
+        "termsType": "Marketplace Sellers Conditions",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "WhatsApp",
+        "termsType": "Business Mediation Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "X",
+        "termsType": "Trackers Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "X",
+        "termsType": "Privacy Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "X",
+        "termsType": "Terms of Service",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "X",
+        "termsType": "Developer Terms",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "X",
+        "termsType": "Commercial Terms",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "X",
+        "termsType": "Law Enforcement Guidelines",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "X",
+        "termsType": "In-App Purchases Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "X",
+        "termsType": "Copyright Claims Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "X",
+        "termsType": "Data Processor Agreement",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "X",
+        "termsType": "Deceased Users",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "X",
+        "termsType": "Ranking Parameters Description",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "X",
+        "termsType": "Community Guidelines",
+        "reason": "no outcome recorded before the engine crashed"
+      },
+      {
+        "serviceId": "X",
+        "termsType": "Content Monetisation Policy",
+        "reason": "no outcome recorded before the engine crashed"
+      }
+    ]
   },
   "transitions": {
     "newFailures": [],
