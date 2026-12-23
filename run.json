@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-7577346c-8e4e-4427-b5d6-ec398a31f754",
+  "runId": "ota-run-fb7e9688-c92a-4305-90dd-6a524786fabe",
   "collectionId": "kenya",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2026-12-23T10:30:04.953Z",
-    "endDate": "2026-12-23T11:42:57.133Z",
+    "startDate": "2026-12-23T22:30:05.209Z",
+    "endDate": null,
     "engineVersion": "18.0.0",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "539d2b58aeca77cef37a7b3318d9e94c42611105",
@@ -14,27 +14,17 @@
     "terms": 106
   },
   "tracked": {
-    "ok": 104,
-    "failed": 2
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 106,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
     "newFailures": [],
-    "recoveries": [
-      {
-        "serviceId": "GlovoApp Kenya",
-        "termsType": "Terms of Service"
-      }
-    ],
-    "reasonChanges": [
-      {
-        "serviceId": "X",
-        "termsType": "Community Guidelines"
-      }
-    ]
+    "recoveries": [],
+    "reasonChanges": []
   },
   "transientErrors": 0
 }
