@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-18T11:31:44.655Z",
+    "date": "2026-12-28T23:41:44.743Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -11,7 +11,7 @@
         "remove": ".ct17-banner-container",
         "executeClientScripts": false,
         "mimeType": "text/html",
-        "snapshotId": "a879d0ceda94e0881d7c4096e77c3f87dafa22d5"
+        "snapshotId": "43c5f39ffa421c25761c971bbca98be0cabfd6ca"
       },
       {
         "id": "en-rules-and-policies-data-processing-legal-bases",
@@ -23,7 +23,7 @@
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "3ffedaba89e14a99a0cd2f3eb740f2d5e0e336ed"
+        "snapshotId": "29468f2cc79d4c432d78bdce4e4acddfacf0afb3"
       },
       {
         "id": "en-rules-and-policies-information-for-parents-and-minor-users",
@@ -35,7 +35,7 @@
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "398202a9b71c6f0af385bb786fb68d1e23361042"
+        "snapshotId": "8826e8582c644ff6e696ca15ee781d5c264030d4"
       },
       {
         "id": "en-safety-and-security-data-through-partnerships",
@@ -47,8 +47,13 @@
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "ef5ec7b9147476b188268e23159a40ad3beb3685"
+        "snapshotId": "31f2669df544ad93aea2d1f5fca6e8ad3372ddca"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://help.x.com/en/rules-and-policies/information-for-parents-and-minor-users'"
+      ]
+    }
   }
 }
