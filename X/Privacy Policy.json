@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-12-28T23:41:44.743Z",
+    "date": "2026-12-29T11:38:35.051Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -11,7 +11,7 @@
         "remove": ".ct17-banner-container",
         "executeClientScripts": false,
         "mimeType": "text/html",
-        "snapshotId": "43c5f39ffa421c25761c971bbca98be0cabfd6ca"
+        "snapshotId": "db5d39642fd91065c9ec60c7b6a035223181977e"
       },
       {
         "id": "en-rules-and-policies-data-processing-legal-bases",
@@ -47,13 +47,8 @@
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "31f2669df544ad93aea2d1f5fca6e8ad3372ddca"
+        "snapshotId": "7c64f43e8aaa0c6f86b53d27ac432d4414ef4ed7"
       }
-    ],
-    "transientError": {
-      "reasons": [
-        "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://help.x.com/en/rules-and-policies/information-for-parents-and-minor-users'"
-      ]
-    }
+    ]
   }
 }
