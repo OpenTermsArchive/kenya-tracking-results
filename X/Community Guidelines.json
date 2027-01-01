@@ -1,7 +1,7 @@
 {
   "status": "failed",
   "event": {
-    "date": "2026-12-31T23:43:10.065Z",
+    "date": "2027-01-01T11:34:27.940Z",
     "serviceName": "X",
     "sourceDocuments": [
       {
@@ -14,7 +14,7 @@
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "34b8149f0e0288b418756b2fdeb0fbd17bd4c625"
       },
       {
         "id": "en-rules-and-policies-violent-content",
@@ -38,7 +38,7 @@
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "f735a6c33f8e002aff07d7902dce22d1497e93b6"
+        "snapshotId": null
       },
       {
         "id": "en-rules-and-policies-child-safety",
@@ -98,7 +98,7 @@
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "2487c2469b086207402f17b1fbcb71ebb2b5b428"
+        "snapshotId": null
       },
       {
         "id": "en-rules-and-policies-adult-content",
@@ -110,7 +110,7 @@
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "4cdf92d80d42028eb0f24870fddc4898bcc04a87"
+        "snapshotId": "798b3f86e8be302ad3c0d6623a787c888e7b108c"
       },
       {
         "id": "en-rules-and-policies-shopping-policies",
@@ -122,7 +122,7 @@
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "8ea14e8ef7d08414a067a9e81fca2e6b36bcf57e"
+        "snapshotId": null
       },
       {
         "id": "en-rules-and-policies-personal-information",
@@ -134,7 +134,7 @@
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "83f28cf78aefdcabaeb01d3f4ac26166798baafc"
       },
       {
         "id": "en-rules-and-policies-intimate-media",
@@ -146,7 +146,7 @@
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "469bcd9072322a50c018d5a3933044cbc97953f0"
       },
       {
         "id": "en-rules-and-policies-authenticity",
@@ -158,7 +158,7 @@
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "509c593516bc1de915a490940e20c7f09f069eb5"
       },
       {
         "id": "en-rules-and-policies-election-integrity-policy",
@@ -170,7 +170,7 @@
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "e3c5348af58a477abe466554f0cf2b2175371b01"
       },
       {
         "id": "en-rules-and-policies-x-trademark-policy",
@@ -218,7 +218,7 @@
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "9a7742a7578eae6d51869c4e318dd9c37811edd1"
+        "snapshotId": null
       },
       {
         "id": "en-rules-and-policies-counterfeit-goods-policy",
@@ -242,7 +242,7 @@
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "288a13aea6303f3f11dcb242f816c4db8f3c502a"
+        "snapshotId": null
       },
       {
         "id": "en-rules-and-policies-x-limits",
@@ -325,8 +325,8 @@
         ],
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
-        "mimeType": null,
-        "snapshotId": null
+        "mimeType": "text/html",
+        "snapshotId": "4d57b890e90f9e243188055d8b62a7866edb6b3a"
       },
       {
         "id": "en-rules-and-policies-illegal-regulated-behaviors",
@@ -338,7 +338,7 @@
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "b3555db52e8a4850eb2bbef5452ab4c17b8a902e"
+        "snapshotId": null
       },
       {
         "id": "en-rules-and-policies-x-automation",
@@ -362,7 +362,7 @@
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "5b9501b6730d97f69dc03bfeb7acd094ae649a65"
       },
       {
         "id": "en-rules-and-policies-paid-partnerships-policy",
@@ -386,7 +386,7 @@
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "c16c53fdd9cf9ffa7087a570e13c5783ed51104c"
       },
       {
         "id": "en-rules-and-policies-x-rules-and-best-practices",
@@ -398,7 +398,7 @@
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "19de83e686e09e64ca44394e8228f5075a6e8612"
+        "snapshotId": null
       },
       {
         "id": "en-rules-and-policies-notices-on-x",
@@ -424,7 +424,7 @@
         ],
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
-        "mimeType": "text/html",
+        "mimeType": null,
         "snapshotId": null
       },
       {
@@ -452,7 +452,7 @@
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": null
+        "snapshotId": "1db369304ec1d6e43ec53a6e74918e1a30525525"
       },
       {
         "id": "en-rules-and-policies-x-report-violation",
@@ -464,7 +464,7 @@
         "remove": "[aria-label=\"Breadcrumb\"]",
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "dbff45e21c40ed75ff365e3e0620998e0cfabe19"
+        "snapshotId": null
       },
       {
         "id": "en-using-x-parental-consent",
@@ -480,7 +480,7 @@
       }
     ],
     "reasons": [
-      "[fetch] Fetch failed: Received HTTP code 403 when trying to fetch 'https://help.x.com/en/rules-and-policies/media-literacy-plan'"
+      "[fetch] Fetch failed: Timed out after 30 seconds when trying to fetch 'https://help.x.com/en/rules-and-policies/inactive-x-accounts'"
     ]
   }
 }
