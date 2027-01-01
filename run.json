@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-7878a54f-026d-46be-ae20-d099f02c9e49",
+  "runId": "ota-run-5cb3e1bc-001a-4647-b1d7-175974c2c268",
   "collectionId": "kenya",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2027-01-01T10:30:15.608Z",
-    "endDate": "2027-01-01T11:34:28.074Z",
+    "startDate": "2027-01-01T22:30:11.938Z",
+    "endDate": null,
     "engineVersion": "18.0.0",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "539d2b58aeca77cef37a7b3318d9e94c42611105",
@@ -14,31 +14,17 @@
     "terms": 106
   },
   "tracked": {
-    "ok": 102,
-    "failed": 4
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 106,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Instagram",
-        "termsType": "Community Guidelines"
-      },
-      {
-        "serviceId": "Instagram",
-        "termsType": "Advertising Content Policy"
-      }
-    ],
+    "newFailures": [],
     "recoveries": [],
-    "reasonChanges": [
-      {
-        "serviceId": "X",
-        "termsType": "Community Guidelines"
-      }
-    ]
+    "reasonChanges": []
   },
   "transientErrors": 0
 }
