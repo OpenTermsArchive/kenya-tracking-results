@@ -1,7 +1,7 @@
 {
-  "status": "ok",
+  "status": "failed",
   "event": {
-    "date": "2026-12-07T22:31:16.358Z",
+    "date": "2027-01-02T11:31:35.531Z",
     "serviceName": "T-kash",
     "sourceDocuments": [
       {
@@ -10,9 +10,12 @@
         "select": [
           "#content > div > section.elementor-section.elementor-top-section.elementor-element.elementor-element-62debe2.elementor-section-boxed.elementor-section-height-default.elementor-section-height-default > div > div > div"
         ],
-        "mimeType": "text/html",
-        "snapshotId": "cce78fa4c7d5a08fed00a9a60bfa74c5e431d541"
+        "mimeType": null,
+        "snapshotId": null
       }
+    ],
+    "reasons": [
+      "[fetch] Fetch failed: Network system error ENOTFOUND occurred when trying to fetch 'https://telkom.co.ke/t-kash-terms-and-conditions/'"
     ]
   }
 }
