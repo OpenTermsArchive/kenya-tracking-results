@@ -1,12 +1,12 @@
 {
-  "runId": "ota-run-5cb3e1bc-001a-4647-b1d7-175974c2c268",
+  "runId": "ota-run-55e8c1b0-32c4-4c62-af73-5bf8250268fd",
   "collectionId": "kenya",
   "schedule": "30 */12 * * *",
   "lastRun": {
-    "startDate": "2027-01-01T22:30:11.938Z",
-    "endDate": "2027-01-01T23:11:15.899Z",
+    "startDate": "2027-01-02T10:30:13.994Z",
+    "endDate": null,
     "engineVersion": "18.0.0",
-    "status": "completed"
+    "status": "in_progress"
   },
   "declarations": {
     "commit": "539d2b58aeca77cef37a7b3318d9e94c42611105",
@@ -14,34 +14,16 @@
     "terms": 106
   },
   "tracked": {
-    "ok": 100,
-    "failed": 6
+    "ok": 0,
+    "failed": 0
   },
   "coverage": {
-    "processed": 106,
+    "processed": 0,
     "skipped": []
   },
   "transitions": {
-    "newFailures": [
-      {
-        "serviceId": "Facebook",
-        "termsType": "Privacy Policy"
-      },
-      {
-        "serviceId": "Facebook",
-        "termsType": "Community Guidelines"
-      },
-      {
-        "serviceId": "Facebook",
-        "termsType": "Advertising Content Policy"
-      }
-    ],
-    "recoveries": [
-      {
-        "serviceId": "X",
-        "termsType": "Community Guidelines"
-      }
-    ],
+    "newFailures": [],
+    "recoveries": [],
     "reasonChanges": []
   },
   "transientErrors": 0
